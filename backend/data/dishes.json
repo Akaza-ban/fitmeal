@@ -1,0 +1,1426 @@
+[
+ {
+  "id": "pho_bo",
+  "name": "Phở bò",
+  "serving_g": 500,
+  "kcal": 430,
+  "protein_g": 25,
+  "carb_g": 60,
+  "fat_g": 10,
+  "meal_types": [
+   "breakfast",
+   "lunch"
+  ],
+  "allergens": [],
+  "tags": [
+   "beef",
+   "noodle",
+   "soup"
+  ],
+  "price_vnd": 50000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "pho_ga",
+  "name": "Phở gà",
+  "serving_g": 500,
+  "kcal": 400,
+  "protein_g": 24,
+  "carb_g": 58,
+  "fat_g": 8,
+  "meal_types": [
+   "breakfast",
+   "lunch"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "noodle",
+   "soup"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bun_bo_hue",
+  "name": "Bún bò Huế",
+  "serving_g": 550,
+  "kcal": 478,
+  "protein_g": 26,
+  "carb_g": 62,
+  "fat_g": 14,
+  "meal_types": [
+   "breakfast",
+   "lunch"
+  ],
+  "allergens": [
+   "shellfish"
+  ],
+  "tags": [
+   "beef",
+   "pork",
+   "noodle",
+   "soup",
+   "spicy"
+  ],
+  "price_vnd": 50000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bun_rieu",
+  "name": "Bún riêu cua",
+  "serving_g": 500,
+  "kcal": 373,
+  "protein_g": 18,
+  "carb_g": 55,
+  "fat_g": 9,
+  "meal_types": [
+   "breakfast",
+   "lunch"
+  ],
+  "allergens": [
+   "shellfish"
+  ],
+  "tags": [
+   "noodle",
+   "soup"
+  ],
+  "price_vnd": 40000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "hu_tieu_nam_vang",
+  "name": "Hủ tiếu Nam Vang",
+  "serving_g": 500,
+  "kcal": 418,
+  "protein_g": 22,
+  "carb_g": 60,
+  "fat_g": 10,
+  "meal_types": [
+   "breakfast",
+   "lunch"
+  ],
+  "allergens": [
+   "seafood",
+   "shellfish"
+  ],
+  "tags": [
+   "pork",
+   "noodle",
+   "soup"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "mien_ga",
+  "name": "Miến gà",
+  "serving_g": 450,
+  "kcal": 371,
+  "protein_g": 22,
+  "carb_g": 55,
+  "fat_g": 7,
+  "meal_types": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "noodle",
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 40000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "chao_ga",
+  "name": "Cháo gà",
+  "serving_g": 400,
+  "kcal": 286,
+  "protein_g": 18,
+  "carb_g": 40,
+  "fat_g": 6,
+  "meal_types": [
+   "breakfast",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "chao_yen_mach",
+  "name": "Cháo yến mạch sữa",
+  "serving_g": 300,
+  "kcal": 291,
+  "protein_g": 12,
+  "carb_g": 45,
+  "fat_g": 7,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [
+   "milk",
+   "gluten"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_mi_trung",
+  "name": "Bánh mì trứng ốp la",
+  "serving_g": 180,
+  "kcal": 374,
+  "protein_g": 14,
+  "carb_g": 48,
+  "fat_g": 14,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [
+   "egg",
+   "gluten"
+  ],
+  "tags": [
+   "fried"
+  ],
+  "price_vnd": 20000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_mi_thit",
+  "name": "Bánh mì thịt",
+  "serving_g": 200,
+  "kcal": 416,
+  "protein_g": 18,
+  "carb_g": 50,
+  "fat_g": 16,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [
+   "gluten",
+   "egg"
+  ],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 25000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_mi_ga",
+  "name": "Bánh mì gà xé",
+  "serving_g": 200,
+  "kcal": 361,
+  "protein_g": 22,
+  "carb_g": 48,
+  "fat_g": 9,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "tags": [
+   "chicken"
+  ],
+  "price_vnd": 25000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "xoi_ga",
+  "name": "Xôi gà",
+  "serving_g": 250,
+  "kcal": 462,
+  "protein_g": 18,
+  "carb_g": 75,
+  "fat_g": 10,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "xoi_dau_xanh",
+  "name": "Xôi đậu xanh",
+  "serving_g": 200,
+  "kcal": 370,
+  "protein_g": 9,
+  "carb_g": 70,
+  "fat_g": 6,
+  "meal_types": [
+   "breakfast",
+   "snack"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_cuon",
+  "name": "Bánh cuốn chả",
+  "serving_g": 300,
+  "kcal": 357,
+  "protein_g": 14,
+  "carb_g": 55,
+  "fat_g": 9,
+  "meal_types": [
+   "breakfast"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 35000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_bao",
+  "name": "Bánh bao nhân thịt",
+  "serving_g": 150,
+  "kcal": 330,
+  "protein_g": 12,
+  "carb_g": 48,
+  "fat_g": 10,
+  "meal_types": [
+   "breakfast",
+   "snack"
+  ],
+  "allergens": [
+   "gluten",
+   "egg"
+  ],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "trung_luoc",
+  "name": "Trứng gà luộc (2 quả)",
+  "serving_g": 100,
+  "kcal": 146,
+  "protein_g": 13,
+  "carb_g": 1,
+  "fat_g": 10,
+  "meal_types": [
+   "breakfast",
+   "snack"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 8000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bo_kho",
+  "name": "Bò kho",
+  "serving_g": 300,
+  "kcal": 286,
+  "protein_g": 28,
+  "carb_g": 12,
+  "fat_g": 14,
+  "meal_types": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "beef",
+   "soup"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "com_trang",
+  "name": "Cơm trắng (1 bát)",
+  "serving_g": 150,
+  "kcal": 188,
+  "protein_g": 4,
+  "carb_g": 42,
+  "fat_g": 0.5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "rice",
+   "vegetarian"
+  ],
+  "price_vnd": 5000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "com_gao_lut",
+  "name": "Cơm gạo lứt (1 bát)",
+  "serving_g": 150,
+  "kcal": 182,
+  "protein_g": 4,
+  "carb_g": 38,
+  "fat_g": 1.5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "rice",
+   "vegetarian"
+  ],
+  "price_vnd": 7000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "khoai_lang_luoc",
+  "name": "Khoai lang luộc",
+  "serving_g": 200,
+  "kcal": 175,
+  "protein_g": 3,
+  "carb_g": 40,
+  "fat_g": 0.3,
+  "meal_types": [
+   "snack",
+   "breakfast",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "com_tam_suon",
+  "name": "Cơm tấm sườn nướng",
+  "serving_g": 400,
+  "kcal": 620,
+  "protein_g": 30,
+  "carb_g": 80,
+  "fat_g": 20,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "rice"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "com_ga_hai_nam",
+  "name": "Cơm gà Hải Nam",
+  "serving_g": 400,
+  "kcal": 554,
+  "protein_g": 32,
+  "carb_g": 75,
+  "fat_g": 14,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "rice"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bun_cha",
+  "name": "Bún chả Hà Nội",
+  "serving_g": 450,
+  "kcal": 526,
+  "protein_g": 26,
+  "carb_g": 65,
+  "fat_g": 18,
+  "meal_types": [
+   "lunch"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "noodle"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bun_thit_nuong",
+  "name": "Bún thịt nướng",
+  "serving_g": 400,
+  "kcal": 470,
+  "protein_g": 24,
+  "carb_g": 62,
+  "fat_g": 14,
+  "meal_types": [
+   "lunch"
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "pork",
+   "noodle"
+  ],
+  "price_vnd": 40000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "mi_xao_bo",
+  "name": "Mì xào bò",
+  "serving_g": 350,
+  "kcal": 526,
+  "protein_g": 26,
+  "carb_g": 65,
+  "fat_g": 18,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "tags": [
+   "beef",
+   "noodle",
+   "fried"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "com_chien_trung",
+  "name": "Cơm chiên trứng",
+  "serving_g": 350,
+  "kcal": 500,
+  "protein_g": 14,
+  "carb_g": 75,
+  "fat_g": 16,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "rice",
+   "fried"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "thit_kho_trung",
+  "name": "Thịt kho trứng",
+  "serving_g": 180,
+  "kcal": 310,
+  "protein_g": 22,
+  "carb_g": 6,
+  "fat_g": 22,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ca_kho_to",
+  "name": "Cá kho tộ",
+  "serving_g": 150,
+  "kcal": 206,
+  "protein_g": 24,
+  "carb_g": 5,
+  "fat_g": 10,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "tags": [],
+  "price_vnd": 35000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ga_luoc",
+  "name": "Gà luộc bỏ da",
+  "serving_g": 150,
+  "kcal": 206,
+  "protein_g": 38,
+  "carb_g": 0,
+  "fat_g": 6,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "low_fat"
+  ],
+  "price_vnd": 35000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "uc_ga_ap_chao",
+  "name": "Ức gà áp chảo",
+  "serving_g": 150,
+  "kcal": 209,
+  "protein_g": 40,
+  "carb_g": 1,
+  "fat_g": 5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken",
+   "low_fat"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ga_kho_gung",
+  "name": "Gà kho gừng",
+  "serving_g": 180,
+  "kcal": 248,
+  "protein_g": 30,
+  "carb_g": 5,
+  "fat_g": 12,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "chicken"
+  ],
+  "price_vnd": 35000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bo_xao_rau_cai",
+  "name": "Bò xào rau cải",
+  "serving_g": 200,
+  "kcal": 244,
+  "protein_g": 26,
+  "carb_g": 8,
+  "fat_g": 12,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "beef"
+  ],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "thit_bo_luoc",
+  "name": "Bắp bò luộc",
+  "serving_g": 150,
+  "kcal": 216,
+  "protein_g": 36,
+  "carb_g": 0,
+  "fat_g": 8,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "beef",
+   "low_fat"
+  ],
+  "price_vnd": 50000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "suon_xao_chua_ngot",
+  "name": "Sườn xào chua ngọt",
+  "serving_g": 200,
+  "kcal": 350,
+  "protein_g": 24,
+  "carb_g": 14,
+  "fat_g": 22,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "fried"
+  ],
+  "price_vnd": 40000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "thit_lon_luoc",
+  "name": "Thịt lợn nạc luộc",
+  "serving_g": 150,
+  "kcal": 209,
+  "protein_g": 32,
+  "carb_g": 0,
+  "fat_g": 9,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "low_fat"
+  ],
+  "price_vnd": 30000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "nem_ran",
+  "name": "Nem rán (3 chiếc)",
+  "serving_g": 120,
+  "kcal": 246,
+  "protein_g": 10,
+  "carb_g": 20,
+  "fat_g": 14,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "fried"
+  ],
+  "price_vnd": 25000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "vit_quay",
+  "name": "Vịt quay",
+  "serving_g": 150,
+  "kcal": 356,
+  "protein_g": 24,
+  "carb_g": 2,
+  "fat_g": 28,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "duck",
+   "fried"
+  ],
+  "price_vnd": 50000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "tom_rang",
+  "name": "Tôm rang thịt",
+  "serving_g": 150,
+  "kcal": 201,
+  "protein_g": 26,
+  "carb_g": 4,
+  "fat_g": 9,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "shellfish",
+   "seafood"
+  ],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 50000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "muc_xao",
+  "name": "Mực xào cần tỏi",
+  "serving_g": 180,
+  "kcal": 200,
+  "protein_g": 24,
+  "carb_g": 8,
+  "fat_g": 8,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "seafood",
+   "shellfish"
+  ],
+  "tags": [],
+  "price_vnd": 55000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ca_hoi_ap_chao",
+  "name": "Cá hồi áp chảo",
+  "serving_g": 150,
+  "kcal": 290,
+  "protein_g": 32,
+  "carb_g": 0,
+  "fat_g": 18,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "fish",
+   "seafood"
+  ],
+  "tags": [],
+  "price_vnd": 90000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ca_thu_sot_ca",
+  "name": "Cá thu sốt cà chua",
+  "serving_g": 150,
+  "kcal": 236,
+  "protein_g": 26,
+  "carb_g": 6,
+  "fat_g": 12,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "fish",
+   "seafood"
+  ],
+  "tags": [],
+  "price_vnd": 45000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "dau_phu_sot_ca",
+  "name": "Đậu phụ sốt cà chua",
+  "serving_g": 200,
+  "kcal": 187,
+  "protein_g": 14,
+  "carb_g": 8,
+  "fat_g": 11,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "dau_phu_nhoi_thit",
+  "name": "Đậu phụ nhồi thịt",
+  "serving_g": 200,
+  "kcal": 230,
+  "protein_g": 20,
+  "carb_g": 6,
+  "fat_g": 14,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "pork"
+  ],
+  "price_vnd": 25000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "dau_hu_kho_nam",
+  "name": "Đậu hũ kho nấm",
+  "serving_g": 200,
+  "kcal": 169,
+  "protein_g": 13,
+  "carb_g": 9,
+  "fat_g": 9,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 20000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "trung_chien",
+  "name": "Trứng chiên (2 quả)",
+  "serving_g": 110,
+  "kcal": 191,
+  "protein_g": 13,
+  "carb_g": 1,
+  "fat_g": 15,
+  "meal_types": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "vegetarian",
+   "fried"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "canh_chua_ca",
+  "name": "Canh chua cá lóc",
+  "serving_g": 350,
+  "kcal": 148,
+  "protein_g": 18,
+  "carb_g": 10,
+  "fat_g": 4,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "tags": [
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 35000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "canh_bi_do",
+  "name": "Canh bí đỏ thịt băm",
+  "serving_g": 300,
+  "kcal": 133,
+  "protein_g": 10,
+  "carb_g": 12,
+  "fat_g": 5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "canh_rau_ngot",
+  "name": "Canh rau ngót thịt băm",
+  "serving_g": 300,
+  "kcal": 92,
+  "protein_g": 9,
+  "carb_g": 5,
+  "fat_g": 4,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "pork",
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 12000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "canh_dau_phu_ca_chua",
+  "name": "Canh đậu phụ cà chua",
+  "serving_g": 300,
+  "kcal": 105,
+  "protein_g": 8,
+  "carb_g": 7,
+  "fat_g": 5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "vegetarian",
+   "soup",
+   "low_fat"
+  ],
+  "price_vnd": 12000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "rau_muong_xao",
+  "name": "Rau muống xào tỏi",
+  "serving_g": 200,
+  "kcal": 115,
+  "protein_g": 5,
+  "carb_g": 8,
+  "fat_g": 7,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "rau_cai_luoc",
+  "name": "Rau cải luộc",
+  "serving_g": 200,
+  "kcal": 40,
+  "protein_g": 3,
+  "carb_g": 6,
+  "fat_g": 0.5,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 8000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "bong_cai_xao",
+  "name": "Súp lơ xanh xào",
+  "serving_g": 200,
+  "kcal": 126,
+  "protein_g": 6,
+  "carb_g": 12,
+  "fat_g": 6,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 18000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "nom_dua_chuot",
+  "name": "Nộm dưa chuột cà rốt",
+  "serving_g": 150,
+  "kcal": 75,
+  "protein_g": 2,
+  "carb_g": 10,
+  "fat_g": 3,
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "chuoi",
+  "name": "Chuối (1 quả)",
+  "serving_g": 120,
+  "kcal": 117,
+  "protein_g": 1.3,
+  "carb_g": 27,
+  "fat_g": 0.4,
+  "meal_types": [
+   "snack",
+   "breakfast"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 4000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "tao",
+  "name": "Táo (1 quả)",
+  "serving_g": 180,
+  "kcal": 105,
+  "protein_g": 0.5,
+  "carb_g": 25,
+  "fat_g": 0.3,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "dua_hau",
+  "name": "Dưa hấu (1 đĩa)",
+  "serving_g": 300,
+  "kcal": 104,
+  "protein_g": 1.8,
+  "carb_g": 23,
+  "fat_g": 0.5,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "sua_chua",
+  "name": "Sữa chua không đường",
+  "serving_g": 100,
+  "kcal": 63,
+  "protein_g": 4,
+  "carb_g": 5,
+  "fat_g": 3,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 7000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "sua_tuoi",
+  "name": "Sữa tươi không đường (250ml)",
+  "serving_g": 250,
+  "kcal": 152,
+  "protein_g": 8,
+  "carb_g": 12,
+  "fat_g": 8,
+  "meal_types": [
+   "snack",
+   "breakfast"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "sua_dau_nanh",
+  "name": "Sữa đậu nành (250ml)",
+  "serving_g": 250,
+  "kcal": 108,
+  "protein_g": 8,
+  "carb_g": 10,
+  "fat_g": 4,
+  "meal_types": [
+   "snack",
+   "breakfast"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 8000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "hat_dieu",
+  "name": "Hạt điều (30g)",
+  "serving_g": 30,
+  "kcal": 173,
+  "protein_g": 5,
+  "carb_g": 9,
+  "fat_g": 13,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [
+   "tree_nut"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 12000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "lac_rang",
+  "name": "Lạc rang (30g)",
+  "serving_g": 30,
+  "kcal": 174,
+  "protein_g": 7,
+  "carb_g": 5,
+  "fat_g": 14,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 5000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "whey",
+  "name": "Whey protein pha nước (1 muỗng)",
+  "serving_g": 30,
+  "kcal": 122,
+  "protein_g": 24,
+  "carb_g": 3,
+  "fat_g": 1.5,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "tags": [],
+  "price_vnd": 20000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "ngo_luoc",
+  "name": "Ngô luộc (1 bắp)",
+  "serving_g": 200,
+  "kcal": 198,
+  "protein_g": 6,
+  "carb_g": 38,
+  "fat_g": 2.5,
+  "meal_types": [
+   "snack",
+   "breakfast"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian",
+   "low_fat"
+  ],
+  "price_vnd": 10000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "che_dau_den",
+  "name": "Chè đậu đen",
+  "serving_g": 250,
+  "kcal": 270,
+  "protein_g": 8,
+  "carb_g": 55,
+  "fat_g": 2,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 15000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "sinh_to_bo",
+  "name": "Sinh tố bơ ít đường",
+  "serving_g": 300,
+  "kcal": 271,
+  "protein_g": 4,
+  "carb_g": 30,
+  "fat_g": 15,
+  "meal_types": [
+   "snack"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 25000,
+  "source": "uoc_tinh",
+  "verified": false
+ },
+ {
+  "id": "banh_mi_den_trung",
+  "name": "Bánh mì đen + 1 trứng luộc",
+  "serving_g": 120,
+  "kcal": 219,
+  "protein_g": 11,
+  "carb_g": 28,
+  "fat_g": 7,
+  "meal_types": [
+   "snack",
+   "breakfast"
+  ],
+  "allergens": [
+   "gluten",
+   "egg"
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "price_vnd": 12000,
+  "source": "uoc_tinh",
+  "verified": false
+ }
+]

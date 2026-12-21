@@ -1,0 +1,106 @@
+"""SwapService: đổi một bữa (dùng qua công cụ swap_meal của trợ lý)."""
+from __future__ import annotations
+
+import itertools
+
+from sqlalchemy.orm import Session
+
+from app.core.text import fmt_num
+from app.db.repos import PlanRepository
+from app.models.enums import MEAL_LABELS_VI, SERVING_STEPS, MealType, PlanStatus
+from app.models.schemas import (
+    MealItemDraft,
+    MealPlan,
+    NutritionTarget,
+    PlanDay,
+    PlanMeal,
+    SwapDraft,
+    UserProfile,
+)
+from app.pipeline.meal_plan import dish_table
+from app.pipeline.services import Services
+
+TOP_CANDIDATES = 15
+
+
+class SwapError(Exception):
+    pass
+
+
+class SwapService:
+    def __init__(self, svc: Services):
+        self.svc = svc
+
+    def _fit_servings(self, day: PlanDay, meal: MealType, items: list[MealItemDraft], t: NutritionTarget) -> list[MealItemDraft]:
+        """Chọn khẩu phần cho các món mới để tổng ngày gần mục tiêu nhất."""
+        others = sum(m.totals.kcal for m in day.meals if m.meal != meal)
+        dishes = [self.svc.catalog.dish(i.dish_id) for i in items]
+        best, best_err = None, float("inf")
+        for combo in itertools.product(SERVING_STEPS, repeat=len(items)):
+            k = others + sum(d.kcal * s for d, s in zip(dishes, combo))
+            err = abs(k - t.kcal) + 10 * sum(abs(s - i.servings) for s, i in zip(combo, items))
+            if err < best_err:
+                best, best_err = combo, err
+        return [MealItemDraft(dish_id=i.dish_id, servings=s) for i, s in zip(items, best)]
+
+    def swap(self, s: Session, plan_id: str, day: int, meal: MealType | str, request: str,
+             p: UserProfile, t: NutritionTarget) -> tuple[MealPlan, str]:
+        meal = MealType(meal)
+        repo = PlanRepository(s, self.svc.catalog)
+        plan = repo.load_meal_plan(plan_id, t)
+        if plan is None:
+            raise SwapError("Không tìm thấy thực đơn.")
+        dayobj = next((d for d in plan.days if d.day == day), None)
+        if dayobj is None:
+            raise SwapError(f"Thực đơn không có ngày {day}.")
+        old = next((m for m in dayobj.meals if m.meal == meal), None)
+        if old is None:
+            raise SwapError(f"Ngày {day} không có {MEAL_LABELS_VI[meal].lower()}.")
+        budget = max(150.0, t.kcal - (dayobj.totals.kcal - old.totals.kcal))
+        others_p = sum(m.totals.protein_g for m in dayobj.meals if m.meal != meal)
+        budget_p = max(10.0, t.protein_g - others_p)
+        exclude = {i.dish_id for i in old.items if i.dish_id not in ("com_trang", "com_gao_lut")}
+        cands = self.svc.dish_filter.rank_candidates(meal, budget, p, exclude=exclude, top=TOP_CANDIDATES)
+        # cho phép thêm cơm/rau ăn kèm cho bữa chính
+        if meal in (MealType.lunch, MealType.dinner):
+            extra = [d for d in self.svc.dish_filter.filter(p) if meal in d.meal_types and d not in cands
+                     and (d.id in ("com_trang", "com_gao_lut") or ("soup" in d.tags and d.kcal < 200)
+                          or d.id.startswith("rau"))]
+            cands = cands + extra[:6]
+        if not cands:
+            raise SwapError("Không tìm được món thay thế phù hợp với hồ sơ của bạn.")
+        cand_ids = {d.id for d in cands}
+        system, user = self.svc.prompts.render(
+            "swap_meal", budget=fmt_num(budget), protein=fmt_num(budget_p), meal=MEAL_LABELS_VI[meal], day=day,
+            current=", ".join(f"{i.name}×{i.servings:g}" for i in old.items), request=request,
+            table=dish_table(cands, with_meals=False),
+        )
+        ctx = {"meal": meal.value, "budget_kcal": budget, "budget_protein": budget_p, "request": request,
+               "candidates": [d.model_dump(mode="json") for d in cands]}
+        draft: SwapDraft | None = None
+        for _ in range(2):
+            try:
+                d = self.svc.llm.structured("swap_meal", system, user, SwapDraft, context=ctx, temperature=0.5)
+            except Exception:
+                break
+            if all(i.dish_id in cand_ids for i in d.items):
+                draft = d
+                break
+            user += "\n\nLần trước có mã món ngoài danh sách ứng viên. Chỉ dùng mã trong danh sách."
+        reason = draft.reason if draft else "Chọn món ứng viên gần ngân sách kcal nhất."
+        items = draft.items if draft else [MealItemDraft(dish_id=cands[0].id, servings=1)]
+        items = self._fit_servings(dayobj, meal, items, t)
+        new_items = [self.svc.calc.item(i.dish_id, i.servings) for i in items]
+        dayobj.meals = [PlanMeal(meal=meal, items=new_items, totals=self.svc.calc.totals(new_items))
+                        if m.meal == meal else m for m in dayobj.meals]
+        new_day = self.svc.calc.recompute_day(dayobj)
+        days = [new_day if d.day == day else d for d in plan.days]
+        report = self.svc.validator.validate(days, t, p)
+        new = MealPlan(
+            profile_id=plan.profile_id, parent_plan_id=plan.id, version=plan.version + 1, mode=plan.mode,
+            status=PlanStatus.valid if report.valid else PlanStatus.invalid, days=days, report=report, target=t,
+            distinct_dishes=len({i.dish_id for d in days for m in d.meals for i in m.items}),
+        )
+        report.repair_rounds = plan.report.repair_rounds if plan.report else 0
+        repo.save_meal_plan(new)
+        return new, reason

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.env
+backend/app.db
+backend/.llm_cache/
+backend/eval/results/eval.db
+frontend/node_modules/
+frontend/dist/
+backend/.rag_index/

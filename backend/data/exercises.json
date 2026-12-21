@@ -1,0 +1,1093 @@
+[
+ {
+  "id": "Bodyweight_Squat",
+  "name_en": "Bodyweight Squat",
+  "name_vi": "Squat tay không",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng rộng bằng vai, hạ hông như ngồi ghế.",
+   "Giữ lưng thẳng, gót chân bám sàn, đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Lunges",
+  "name_en": "Lunges",
+  "name_vi": "Chùng chân",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Bước một chân lên trước, hạ gối sau gần chạm sàn.",
+   "Đẩy chân trước để về tư thế đứng, đổi chân."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Glute_Bridge",
+  "name_en": "Glute Bridge",
+  "name_vi": "Cầu mông",
+  "primary_muscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm ngửa, co gối, bàn chân đặt sàn.",
+   "Đẩy hông lên cao, siết mông, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Wall_Sit",
+  "name_en": "Wall Sit",
+  "name_vi": "Ngồi tựa tường",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Tựa lưng vào tường, hạ người đến khi đùi song song sàn.",
+   "Giữ nguyên tư thế."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Calf_Raise",
+  "name_en": "Standing Calf Raises",
+  "name_vi": "Nhón gót",
+  "primary_muscles": [
+   "calves"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng thẳng, nhón gót lên cao nhất.",
+   "Hạ chậm gót xuống."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Bulgarian_Split_Squat",
+  "name_en": "Bulgarian Split Squat",
+  "name_vi": "Squat Bulgaria",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "bodyweight",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Gác mu bàn chân sau lên ghế.",
+   "Hạ người bằng chân trước, giữ thân thẳng."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Pushups",
+  "name_en": "Pushups",
+  "name_vi": "Chống đẩy",
+  "primary_muscles": [
+   "chest",
+   "triceps",
+   "shoulders"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Hai tay rộng hơn vai, thân thẳng.",
+   "Hạ ngực gần sàn rồi đẩy lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Knee_Pushup",
+  "name_en": "Knee Pushup",
+  "name_vi": "Chống đẩy chống gối",
+  "primary_muscles": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Chống gối xuống sàn, thân thẳng từ gối tới vai.",
+   "Hạ ngực rồi đẩy lên."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Pike_Pushup",
+  "name_en": "Pike Pushup",
+  "name_vi": "Chống đẩy chữ V ngược",
+  "primary_muscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Đẩy hông cao thành chữ V ngược.",
+   "Gập khuỷu tay, hạ đầu về phía sàn rồi đẩy lên."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Bench_Dips",
+  "name_en": "Bench Dips",
+  "name_vi": "Dips trên ghế",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Chống hai tay ra sau lên mép ghế.",
+   "Hạ người bằng cách gập khuỷu, đẩy lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Pullups",
+  "name_en": "Pullups",
+  "name_vi": "Kéo xà đơn",
+  "primary_muscles": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Treo người trên xà, tay rộng hơn vai.",
+   "Kéo cằm qua xà, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Inverted_Row",
+  "name_en": "Inverted Row",
+  "name_vi": "Kéo người dưới bàn",
+  "primary_muscles": [
+   "middle back",
+   "lats",
+   "biceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm dưới mép bàn chắc chắn, nắm mép bàn.",
+   "Kéo ngực lên sát mép bàn, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Superman",
+  "name_en": "Superman",
+  "name_vi": "Siêu nhân",
+  "primary_muscles": [
+   "lower back"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm sấp, duỗi thẳng tay chân.",
+   "Nâng tay và chân khỏi sàn, giữ 2 giây, hạ xuống."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Plank",
+  "name_en": "Plank",
+  "name_vi": "Plank",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Chống khuỷu tay, thân thẳng từ đầu đến gót.",
+   "Siết bụng, giữ nguyên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Side_Plank",
+  "name_en": "Side Plank",
+  "name_vi": "Plank nghiêng",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm nghiêng, chống một khuỷu tay.",
+   "Nâng hông thành đường thẳng, giữ nguyên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Crunches",
+  "name_en": "Crunches",
+  "name_vi": "Gập bụng",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm ngửa, co gối.",
+   "Cuộn vai lên khỏi sàn, siết bụng, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Leg_Raise",
+  "name_en": "Flat Bench Lying Leg Raise",
+  "name_vi": "Nâng chân nằm",
+  "primary_muscles": [
+   "abdominals"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm ngửa, hai chân duỗi thẳng.",
+   "Nâng chân lên vuông góc rồi hạ chậm, không chạm sàn."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Mountain_Climbers",
+  "name_en": "Mountain Climbers",
+  "name_vi": "Leo núi tại chỗ",
+  "primary_muscles": [
+   "abdominals",
+   "quadriceps"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "cardio",
+  "instructions_vi": [
+   "Ở tư thế chống đẩy.",
+   "Lần lượt kéo gối về phía ngực thật nhanh."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Jumping_Jacks",
+  "name_en": "Jumping Jacks",
+  "name_vi": "Bật nhảy dang tay chân",
+  "primary_muscles": [
+   "quadriceps",
+   "calves"
+  ],
+  "equipment": "bodyweight",
+  "level": "beginner",
+  "category": "cardio",
+  "instructions_vi": [
+   "Bật nhảy dang chân, vỗ tay trên đầu.",
+   "Bật về tư thế đầu, lặp lại nhịp nhàng."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Burpees",
+  "name_en": "Burpees",
+  "name_vi": "Burpee",
+  "primary_muscles": [
+   "quadriceps",
+   "chest"
+  ],
+  "equipment": "bodyweight",
+  "level": "intermediate",
+  "category": "cardio",
+  "instructions_vi": [
+   "Ngồi xuống, bật chân ra sau thành tư thế chống đẩy.",
+   "Thu chân về, bật nhảy lên."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Goblet_Squat",
+  "name_en": "Goblet Squat",
+  "name_vi": "Squat ôm tạ đơn",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ôm một tạ đơn trước ngực.",
+   "Squat sâu, giữ lưng thẳng, đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Lunges",
+  "name_en": "Dumbbell Lunges",
+  "name_vi": "Chùng chân cầm tạ đơn",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Hai tay cầm tạ đơn thả dọc người.",
+   "Bước lên, hạ gối sau, đẩy về."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Romanian_Deadlift",
+  "name_en": "Romanian Deadlift With Dumbbells",
+  "name_vi": "Romanian deadlift tạ đơn",
+  "primary_muscles": [
+   "hamstrings",
+   "glutes",
+   "lower back"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Cầm tạ trước đùi, gối hơi chùng.",
+   "Đẩy hông ra sau, hạ tạ dọc chân, giữ lưng thẳng, đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Bench_Press",
+  "name_en": "Dumbbell Bench Press",
+  "name_vi": "Đẩy ngực tạ đơn",
+  "primary_muscles": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm trên ghế, tạ ngang ngực.",
+   "Đẩy tạ thẳng lên, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Floor_Press",
+  "name_en": "Dumbbell Floor Press",
+  "name_vi": "Đẩy ngực tạ đơn trên sàn",
+  "primary_muscles": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm trên sàn, khuỷu tay chạm sàn.",
+   "Đẩy tạ thẳng lên, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Shoulder_Press",
+  "name_en": "Dumbbell Shoulder Press",
+  "name_vi": "Đẩy vai tạ đơn",
+  "primary_muscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi thẳng, tạ ngang vai.",
+   "Đẩy tạ qua đầu, hạ chậm về ngang vai."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Lateral_Raise",
+  "name_en": "Side Lateral Raise",
+  "name_vi": "Nâng tạ sang ngang",
+  "primary_muscles": [
+   "shoulders"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng thẳng, tạ hai bên.",
+   "Nâng tạ sang ngang tới vai, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "One_Arm_Dumbbell_Row",
+  "name_en": "One-Arm Dumbbell Row",
+  "name_vi": "Kéo tạ đơn một tay",
+  "primary_muscles": [
+   "lats",
+   "middle back",
+   "biceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Chống một tay và gối lên ghế.",
+   "Kéo tạ về hông, siết lưng, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Bicep_Curl",
+  "name_en": "Dumbbell Bicep Curl",
+  "name_vi": "Cuốn tạ tay trước",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng thẳng, khuỷu tay sát người.",
+   "Cuốn tạ lên vai, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Hammer_Curls",
+  "name_en": "Hammer Curls",
+  "name_vi": "Cuốn tạ kiểu búa",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Cầm tạ lòng bàn tay hướng vào nhau.",
+   "Cuốn tạ lên, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Triceps_Extension",
+  "name_en": "Dumbbell One-Arm Triceps Extension",
+  "name_vi": "Duỗi tay sau với tạ đơn",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Giơ tạ qua đầu, khuỷu tay hướng lên.",
+   "Hạ tạ ra sau đầu rồi duỗi thẳng tay."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Triceps_Extension/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Triceps_Extension/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Triceps_Extension/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Calf_Raise",
+  "name_en": "Dumbbell Calf Raise",
+  "name_vi": "Nhón gót cầm tạ",
+  "primary_muscles": [
+   "calves"
+  ],
+  "equipment": "dumbbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Cầm tạ hai bên.",
+   "Nhón gót lên cao, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Dumbbell_Flyes",
+  "name_en": "Dumbbell Flyes",
+  "name_vi": "Ép ngực tạ đơn",
+  "primary_muscles": [
+   "chest"
+  ],
+  "equipment": "dumbbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm trên ghế, tay mở rộng, khuỷu hơi cong.",
+   "Khép tạ lên trên ngực, mở ra chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Barbell_Squat",
+  "name_en": "Barbell Squat",
+  "name_vi": "Squat tạ đòn",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "barbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Đặt tạ trên vai sau.",
+   "Squat tới đùi song song sàn, đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Barbell_Deadlift",
+  "name_en": "Barbell Deadlift",
+  "name_vi": "Deadlift tạ đòn",
+  "primary_muscles": [
+   "hamstrings",
+   "glutes",
+   "lower back"
+  ],
+  "equipment": "barbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng sát tạ, nắm tạ, lưng thẳng.",
+   "Đẩy chân đứng lên, hạ tạ có kiểm soát."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Barbell_Bench_Press",
+  "name_en": "Barbell Bench Press",
+  "name_vi": "Đẩy ngực tạ đòn",
+  "primary_muscles": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "barbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm trên ghế, nắm tạ rộng hơn vai.",
+   "Hạ tạ chạm ngực, đẩy lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Bent_Over_Barbell_Row",
+  "name_en": "Bent Over Barbell Row",
+  "name_vi": "Kéo tạ đòn gập người",
+  "primary_muscles": [
+   "middle back",
+   "lats"
+  ],
+  "equipment": "barbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Gập người khoảng 45 độ, lưng thẳng.",
+   "Kéo tạ về bụng, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Overhead_Press",
+  "name_en": "Standing Military Press",
+  "name_vi": "Đẩy tạ đòn qua đầu",
+  "primary_muscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "equipment": "barbell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng thẳng, tạ ngang ngực trên.",
+   "Đẩy tạ qua đầu, hạ về ngực."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shoulder_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shoulder_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shoulder_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Barbell_Curl",
+  "name_en": "Barbell Curl",
+  "name_vi": "Cuốn tạ đòn",
+  "primary_muscles": [
+   "biceps"
+  ],
+  "equipment": "barbell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Cầm tạ đòn, khuỷu sát người.",
+   "Cuốn tạ lên ngực, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Leg_Press",
+  "name_en": "Leg Press",
+  "name_vi": "Đạp đùi trên máy",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "machine",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi máy, bàn chân rộng bằng vai.",
+   "Hạ bàn đạp tới gối 90 độ, đạp lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Lying_Leg_Curls",
+  "name_en": "Lying Leg Curls",
+  "name_vi": "Cuốn đùi sau trên máy",
+  "primary_muscles": [
+   "hamstrings"
+  ],
+  "equipment": "machine",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nằm sấp trên máy.",
+   "Cuốn gót về mông, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Leg_Extensions",
+  "name_en": "Leg Extensions",
+  "name_vi": "Duỗi đùi trước trên máy",
+  "primary_muscles": [
+   "quadriceps"
+  ],
+  "equipment": "machine",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi máy, cổ chân dưới đệm.",
+   "Duỗi thẳng chân, hạ chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Machine_Chest_Press",
+  "name_en": "Machine Bench Press",
+  "name_vi": "Đẩy ngực trên máy",
+  "primary_muscles": [
+   "chest",
+   "triceps"
+  ],
+  "equipment": "machine",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi thẳng, tay cầm ngang ngực.",
+   "Đẩy ra trước, về chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Chest_Press/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Chest_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Chest_Press/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Wide_Grip_Lat_Pulldown",
+  "name_en": "Wide-Grip Lat Pulldown",
+  "name_vi": "Kéo xô trên máy",
+  "primary_muscles": [
+   "lats",
+   "biceps"
+  ],
+  "equipment": "cable",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Nắm thanh rộng, ngồi thẳng.",
+   "Kéo thanh xuống ngực trên, về chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Seated_Cable_Rows",
+  "name_en": "Seated Cable Rows",
+  "name_vi": "Kéo cáp ngồi",
+  "primary_muscles": [
+   "middle back",
+   "lats"
+  ],
+  "equipment": "cable",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi thẳng, nắm tay cầm.",
+   "Kéo về bụng, siết lưng, về chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Triceps_Pushdown",
+  "name_en": "Triceps Pushdown",
+  "name_vi": "Ép cáp tay sau",
+  "primary_muscles": [
+   "triceps"
+  ],
+  "equipment": "cable",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng trước máy cáp, khuỷu sát người.",
+   "Ép thanh xuống tới duỗi thẳng tay, về chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Band_Pull_Apart",
+  "name_en": "Band Pull Apart",
+  "name_vi": "Kéo dây kháng lực sang ngang",
+  "primary_muscles": [
+   "shoulders",
+   "middle back"
+  ],
+  "equipment": "band",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Cầm dây trước ngực, tay thẳng.",
+   "Kéo dây sang hai bên, về chậm."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Band_Row",
+  "name_en": "Band Seated Row",
+  "name_vi": "Kéo dây kháng lực",
+  "primary_muscles": [
+   "middle back",
+   "lats"
+  ],
+  "equipment": "band",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ngồi, quấn dây qua bàn chân.",
+   "Kéo dây về bụng, siết lưng."
+  ],
+  "image_url": null,
+  "image_urls": [],
+  "video_url": null
+ },
+ {
+  "id": "Band_Squat",
+  "name_en": "Band Squat",
+  "name_vi": "Squat với dây kháng lực",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "band",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng lên dây, cầm hai đầu dây ngang vai.",
+   "Squat xuống rồi đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Kettlebell_Swing",
+  "name_en": "One-Arm Kettlebell Swings",
+  "name_vi": "Swing tạ ấm",
+  "primary_muscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "equipment": "kettlebell",
+  "level": "intermediate",
+  "category": "strength",
+  "instructions_vi": [
+   "Đứng rộng hơn vai, hai tay cầm tạ ấm.",
+   "Bật hông đưa tạ lên ngang ngực, để tạ rơi về giữa hai chân."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/1.jpg"
+  ],
+  "video_url": null
+ },
+ {
+  "id": "Kettlebell_Goblet_Squat",
+  "name_en": "Kettlebell Goblet Squat",
+  "name_vi": "Squat ôm tạ ấm",
+  "primary_muscles": [
+   "quadriceps",
+   "glutes"
+  ],
+  "equipment": "kettlebell",
+  "level": "beginner",
+  "category": "strength",
+  "instructions_vi": [
+   "Ôm tạ ấm trước ngực.",
+   "Squat sâu, giữ lưng thẳng, đứng lên."
+  ],
+  "image_url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+  "image_urls": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/1.jpg"
+  ],
+  "video_url": null
+ }
+]
