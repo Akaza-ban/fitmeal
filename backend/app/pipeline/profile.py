@@ -3,12 +3,12 @@ from __future__ import annotations
 
 from typing import Any
 
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel, Field, ValidationError
 from sqlalchemy.orm import Session
 
 from app.core.text import fmt_num
 from app.db.repos import ProfileRepository
-from app.models.enums import ProfileStatus
+from app.models.enums import Allergen, Equipment, FoodTag, Goal, Level, ProfileStatus, Sex
 from app.models.schemas import (
     FIELD_LABELS_VI,
     FIELD_RANGES,
@@ -35,6 +35,34 @@ class ProfileResult(BaseModel):
     missing_fields: list[str] = []
     question: str | None = None
     notes: list[str] = []
+
+
+class ProfileForm(BaseModel):
+    """Form hồ sơ bắt buộc trước khi dùng trợ lý. Khoảng hợp lệ khớp FIELD_RANGES."""
+
+    age: int = Field(ge=10, le=100)
+    sex: Sex
+    weight_kg: float = Field(ge=30, le=250)
+    height_cm: float = Field(ge=120, le=220)
+    goal: Goal
+    target_weight_kg: float | None = Field(default=None, ge=30, le=250)
+    sessions_per_week: int = Field(default=3, ge=0, le=7)
+    level: Level = Level.beginner
+    meals_per_day: int = Field(default=3, ge=3, le=4)
+    equipment: list[Equipment] = [Equipment.bodyweight]
+    allergens: list[Allergen] = []
+    excluded_tags: list[FoodTag] = []
+    budget_vnd_per_day: int | None = Field(default=None, ge=0, le=10_000_000)
+    health_conditions: list[str] = Field(default=[], max_length=10)
+    pregnant_or_breastfeeding: bool = False
+
+    def summary(self) -> str:
+        sex = "nam" if self.sex == Sex.male else "nữ"
+        parts = [f"{self.age} tuổi, {sex}, {self.weight_kg:g}kg, cao {self.height_cm:g}cm, mục tiêu {self.goal.value}",
+                 f"tập {self.sessions_per_week} buổi/tuần"]
+        if self.target_weight_kg:
+            parts.append(f"cân nặng mục tiêu {self.target_weight_kg:g}kg")
+        return ", ".join(parts)
 
 
 class ProfileUpdateChanges(BaseModel):
@@ -145,6 +173,20 @@ class ProfilePipeline:
         p = UserProfile(raw_text=text)
         notes = merge_extraction(p, ext)
         return self._finalize(s, p, notes)
+
+    def create_from_form(self, s: Session, form: "ProfileForm") -> ProfileResult:
+        """Lập hồ sơ từ form có cấu trúc: không gọi LLM, vẫn qua guardrail và công thức như luồng văn bản."""
+        data = form.model_dump()
+        conds = [c.strip() for c in data.pop("health_conditions") if c and c.strip()]
+        pregnant = data.pop("pregnant_or_breastfeeding")
+        target_w = data.pop("target_weight_kg")
+        equipment = data["equipment"]
+        if "bodyweight" not in equipment:
+            data["equipment"] = ["bodyweight", *equipment]
+        p = UserProfile(**data, raw_text="(form) " + form.summary())
+        p.risk_flags = RiskFlags(medical_conditions=conds, pregnant_or_breastfeeding=pregnant,
+                                 target_weight_kg=target_w)
+        return self._finalize(s, p, [])
 
     def answer(self, s: Session, profile_id: int, answer: str) -> ProfileResult:
         repo = ProfileRepository(s)

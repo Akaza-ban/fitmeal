@@ -63,6 +63,42 @@ def relax_repeats(report: ValidationReport) -> ValidationReport:
                             repair_rounds=report.repair_rounds, fallback_scaled=report.fallback_scaled)
 
 
+def week_counts(days: list[PlanDay], catalog) -> dict[str, int]:
+    """Số ngày mỗi món chính xuất hiện trong tuần (cách đếm giống validator)."""
+    from app.core.validator import is_side_dish
+
+    counts: dict[str, int] = {}
+    for d in days:
+        for dish_id in {it.dish_id for m in d.meals for it in m.items}:
+            dish = catalog.dish(dish_id)
+            if dish is not None and not is_side_dish(dish):
+                counts[dish_id] = counts.get(dish_id, 0) + 1
+    return counts
+
+
+def boost_protein(svc: Services, days: list[PlanDay], t: NutritionTarget, candidates: list[Dish],
+                  only_day: int | None = None, locked_meals: set | None = None) -> list[PlanDay]:
+    """Lưới an toàn bằng code cho ngày thiếu đạm: chỉnh khẩu phần, chưa đủ thì đổi sang món giàu đạm hơn."""
+    from app.core.validator import PROTEIN_MIN_RATIO
+
+    need = t.protein_g * PROTEIN_MIN_RATIO
+    out = list(days)
+    for i, d in enumerate(out):
+        if (only_day is not None and d.day != only_day) or d.totals.protein_g >= need:
+            continue
+        nd = d if locked_meals else svc.scaler.balance_protein(d, t)
+        if nd.totals.protein_g < need:
+            nd = svc.scaler.swap_for_protein(nd, t, candidates, week_counts(out, svc.catalog), locked_meals)
+        out[i] = nd
+    return out
+
+
+def protein_dishes(candidates: list[Dish], n: int = 10) -> str:
+    """Gợi ý cho LLM: các món ứng viên giàu đạm nhất (g đạm / 100 kcal)."""
+    top = sorted((d for d in candidates if d.kcal > 0), key=lambda d: -d.protein_g / d.kcal)[:n]
+    return ", ".join(f"{d.id} ({d.protein_g:g} g đạm/{d.kcal:.0f} kcal)" for d in top)
+
+
 def merge_day(old: DayDraft | None, new: DayDraft, meals: list) -> DayDraft:
     """Lấy các bữa trong bản sửa; bữa nào LLM bỏ sót thì giữ bữa cũ. Bỏ bữa không thuộc cấu hình."""
     by_meal = {m.meal: m for m in (old.meals if old else []) if m.items}
@@ -87,6 +123,7 @@ class MealPlanPipeline:
             protein_min=fmt_num(t.protein_g * 0.9),
             shares=", ".join(f"{m.value} ≈ {fmt_num(t.kcal * s)} kcal" for m, s in shares.items()),
             table=dish_table(candidates),
+            protein_dishes=protein_dishes(candidates),
         )
 
     def _ctx(self, p: UserProfile, t: NutritionTarget, candidates: list[Dish], **kw) -> dict:
@@ -254,6 +291,8 @@ class MealPlanPipeline:
             if not report.valid and any(v.code in ("KCAL_OUT_OF_RANGE", "PROTEIN_LOW") for v in report.violations):
                 logged += [(rounds, v) for v in report.violations]
                 days = svc.scaler.scale(days, t)
+                # Chỉnh khẩu phần chưa đủ đạm (mọi món đều ít đạm, kcal sát trần): đổi sang món giàu đạm hơn
+                days = boost_protein(svc, days, t, candidates)
                 report = svc.validator.validate(days, t, p)
                 if diversified:
                     report = relax_repeats(report)

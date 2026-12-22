@@ -43,6 +43,47 @@ export interface ProfileOut {
   notes: string[];
   meal_plan_id: string | null;
   workout_plan_id: string | null;
+  roadmap?: Roadmap | null;
+}
+
+export interface RoadmapPhase { name: string; week_from: number; week_to: number; weight_end_kg: number; focus_nutrition: string; focus_training: string }
+export interface Roadmap {
+  bmi: number;
+  bmi_category: string;
+  healthy_weight_min_kg: number;
+  healthy_weight_max_kg: number;
+  start_weight_kg: number;
+  target_weight_kg: number;
+  target_from_user: boolean;
+  rate_kg_per_week: number;
+  weeks: number;
+  target_date: string;
+  daily_kcal: number;
+  daily_protein_g: number;
+  sessions_per_week: number;
+  water_l: number;
+  phases: RoadmapPhase[];
+  checkpoints: { week: number; weight_kg: number }[];
+  notes: string[];
+}
+
+/** Form hồ sơ bắt buộc trước khi hỏi đáp (POST /api/profiles/form, không gọi LLM). */
+export interface ProfileForm {
+  age: number;
+  sex: "male" | "female";
+  weight_kg: number;
+  height_cm: number;
+  goal: "lose_fat" | "maintain" | "gain_muscle";
+  target_weight_kg: number | null;
+  sessions_per_week: number;
+  level: "beginner" | "intermediate" | "advanced";
+  meals_per_day: number;
+  equipment: string[];
+  allergens: string[];
+  excluded_tags: string[];
+  budget_vnd_per_day: number | null;
+  health_conditions: string[];
+  pregnant_or_breastfeeding: boolean;
 }
 
 export interface Totals { kcal: number; protein_g: number; carb_g: number; fat_g: number; price_vnd: number }
@@ -151,6 +192,7 @@ async function req<T>(method: string, path: string, body?: unknown): Promise<T> 
 export const api = {
   health: () => req<{ status: string; llm: { provider: string; model: string }; catalog: { dishes: number; exercises: number }; rag?: { embedder: string; store: string; documents: number } }>("GET", "/health"),
   createProfile: (text: string) => req<ProfileOut>("POST", "/profiles", { text }),
+  createProfileForm: (form: ProfileForm) => req<ProfileOut>("POST", "/profiles/form", form),
   answerProfile: (id: number, answer: string) => req<ProfileOut>("POST", `/profiles/${id}/answer`, { answer }),
   getProfile: (id: number) => req<ProfileOut>("GET", `/profiles/${id}`),
   createMealPlan: (profile_id: number, note?: string) => req<MealPlan>("POST", "/meal-plans", { profile_id, note }),

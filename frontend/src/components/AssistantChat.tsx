@@ -31,15 +31,15 @@ const EXAMPLES = [
   "Bữa sáng nào nhiều đạm mà không có trứng?",
   "Phở bò bao nhiêu kcal?",
   "Bài tập ngực tại nhà cho người mới",
-  "22 tuổi, nam, 70kg, cao 1m72, muốn giảm mỡ, không ăn hải sản, tập 4 buổi/tuần ở nhà có tạ đơn",
+  "Lập kế hoạch tuần cho mình",
 ];
 
 const AFTER_PROFILE = ["Lập kế hoạch tuần cho mình", "Món chay cho bữa trưa", "Tập bụng thế nào cho đúng?"];
 const AFTER_PLAN = ["Đổi bữa trưa thứ 3 sang món ít dầu mỡ", "Tuần này mình chỉ tập được 2 buổi", "Vì sao thứ 4 ăn nhiều cơm vậy?"];
 
 const WELCOME =
-  "Chào bạn! Mình trả lời các câu hỏi về món ăn Việt, dinh dưỡng và bài tập, dựa trên dữ liệu của hệ thống (có ghi nguồn). " +
-  "Nếu muốn có thực đơn và lịch tập riêng, hãy mô tả bản thân (tuổi, giới tính, cân nặng, chiều cao, mục tiêu…) rồi nhắn “lập kế hoạch tuần cho mình”.";
+  "Chào bạn! Hồ sơ và lộ trình của bạn đã sẵn sàng (xem bên phải). Mình trả lời các câu hỏi về món ăn Việt, dinh dưỡng và bài tập " +
+  "dựa trên dữ liệu của hệ thống (có ghi nguồn) và theo mục tiêu của bạn. Khi muốn bắt đầu tuần 1, hãy nhắn “lập kế hoạch tuần cho mình”.";
 
 function loadMsgs(): Msg[] {
   try {

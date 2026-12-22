@@ -5,6 +5,7 @@ import { Bot, CalendarRange, Dumbbell, Salad } from "lucide-react";
 import type { MealPlan, ProfileOut, WorkoutPlan } from "../api";
 import MealPlanView from "./MealPlanView";
 import ProfileSummary from "./ProfileSummary";
+import RoadmapCard from "./RoadmapCard";
 import WorkoutView from "./WorkoutView";
 import { cx } from "./ui";
 
@@ -24,6 +25,7 @@ export default function PlanPanel({ profile, mealPlan, workout, onMeal, onWorkou
 
   return (
     <div className="space-y-4">
+      <RoadmapCard profile={{ ...profile, meal_plan_id: mealPlan?.id ?? null }} onAskAssistant={onAskAssistant} />
       <ProfileSummary profile={profile} />
       {profile.status !== "ok" ? (
         <Placeholder icon={<Bot className="h-8 w-8" />} text={profile.status === "refused" ? "Hồ sơ này không được lập kế hoạch. Bạn có thể mô tả lại trong khung trợ lý." : "Trả lời câu hỏi của trợ lý để hoàn tất hồ sơ."} />

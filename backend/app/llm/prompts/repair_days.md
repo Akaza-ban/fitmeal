@@ -4,6 +4,7 @@ Quy tắc như cũ: chỉ dùng dish_id trong bảng ứng viên; các bữa m�
 
 Ngân sách kcal từng bữa: $shares.
 Cách sửa: thiếu kcal thì tăng servings của món chính/cơm hoặc thêm món; thừa thì giảm; thiếu đạm thì thay/thêm món giàu đạm. Ưu tiên chỉnh khẩu phần trước khi đổi món.
+Nếu thiếu đạm mà kcal đã gần trần: thay món chính ít đạm bằng món giàu đạm có kcal tương đương, ví dụ: $protein_dishes.
 
 Trả về JSON {"days": [...]} chỉ gồm các ngày $fail_days. Mỗi ngày phải có ĐỦ các bữa $meals (viết lại cả bữa không lỗi).
 ---USER---

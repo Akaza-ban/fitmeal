@@ -158,6 +158,43 @@ class Refusal(BaseModel):
     reason: str
 
 
+# ---------------------------------------------------------------- lộ trình (code tính, không LLM)
+
+
+class RoadmapPhase(BaseModel):
+    name: str
+    week_from: int
+    week_to: int
+    weight_end_kg: float
+    focus_nutrition: str
+    focus_training: str
+
+
+class RoadmapCheckpoint(BaseModel):
+    week: int
+    weight_kg: float
+
+
+class Roadmap(BaseModel):
+    bmi: float
+    bmi_category: str
+    healthy_weight_min_kg: float
+    healthy_weight_max_kg: float
+    start_weight_kg: float
+    target_weight_kg: float
+    target_from_user: bool  # True: người dùng tự đặt; False: hệ thống gợi ý
+    rate_kg_per_week: float  # âm = giảm, dương = tăng
+    weeks: int
+    target_date: str  # ISO yyyy-mm-dd
+    daily_kcal: float
+    daily_protein_g: float
+    sessions_per_week: int
+    water_l: float
+    phases: list[RoadmapPhase]
+    checkpoints: list[RoadmapCheckpoint]
+    notes: list[str] = []
+
+
 # ---------------------------------------------------------------- thực đơn: LLM draft
 
 

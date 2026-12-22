@@ -281,7 +281,8 @@ class SwapMealTool(Tool):
             "meal_plan_id": new.id, "day": args.day, "meal": args.meal.value,
             "items": [{"name": i.name, "servings": i.servings, "kcal": round(i.kcal)} for i in m.items],
             "meal_kcal": round(m.totals.kcal), "day_kcal": round(d.totals.kcal), "target_kcal": round(t.kcal),
-        }, message=(f"Đã đổi {MEAL_LABELS_VI[args.meal].lower()} {DAY_NAMES[args.day]}: "
+            "note": reason,
+        }, message=(f"Đã đổi {MEAL_LABELS_VI[args.meal].lower()} {DAY_NAMES[args.day]} (CHỈ các món sau, không có món nào khác): "
                     + ", ".join(f"{i.name} ×{i.servings:g} ({fmt_num(i.kcal)} kcal)" for i in m.items)
                     + f". Tổng ngày: {fmt_num(d.totals.kcal)} kcal (mục tiêu {fmt_num(t.kcal)} kcal). {reason}"))
 

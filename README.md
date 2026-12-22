@@ -2,6 +2,8 @@
 
 Ứng dụng web lập **thực đơn 7 ngày** (món Việt) và **lịch tập tuần** từ mô tả tự nhiên. Toàn bộ thao tác diễn ra trong **một màn hình trợ lý hỏi – đáp (RAG)**: hệ thống chỉ chạy khi người dùng hỏi. Câu hỏi kiến thức được trả lời từ dữ liệu món ăn / bài tập (truy xuất lai BM25 + vector e5, ChromaDB) kèm nguồn; kế hoạch tuần chỉ được lập khi người dùng yêu cầu. Kiến trúc: [docs/kien-truc-rag.md](docs/kien-truc-rag.md).
 
+**Hồ sơ bắt buộc trước khi hỏi đáp** (`POST /api/profiles/form`): lần đầu mở ứng dụng, người dùng điền form 3 bước (thông tin cơ bản → mục tiêu & tập luyện → ăn uống & sức khỏe). Không gọi LLM: guardrail sàng lọc, công thức tính mục tiêu kcal/đạm, rồi `app/core/roadmap.py` tính **lộ trình**: BMI, cân nặng mục tiêu (người dùng đặt hoặc hệ thống gợi ý trong vùng an toàn), tốc độ kg/tuần, số tuần, ngày dự kiến, 3 giai đoạn và cân nặng dự kiến mỗi 4 tuần. Chỉ khi hồ sơ hợp lệ, khung trợ lý mới mở.
+
 **Trả lời có tư vấn:** mỗi câu trả lời gồm 3 phần (Trả lời → Với bạn → Gợi ý). Phần "Với bạn" dùng số liệu do code tính từ hồ sơ (% mục tiêu ngày, so với ngân sách từng bữa); LLM gợi ý 2–3 câu hỏi tiếp theo.
 
 **Chụp ảnh bữa ăn** (`POST /api/meal-photo`): GPT-4o-mini (vision) nhận món + khẩu phần → khớp mã món (đúng tên, hoặc RAG khi trùng ≥ 2 từ) → code tính kcal/đạm, so ngân sách bữa, cảnh báo dị ứng, gợi ý món thay thế → LLM viết lời khuyên, mọi con số được đối chiếu lại. Món không có trong dữ liệu thì không ước kcal.

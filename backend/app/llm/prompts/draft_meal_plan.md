@@ -7,6 +7,7 @@ Quy tắc bắt buộc:
 - Tổng kcal mỗi ngày phải trong khoảng $kcal_low–$kcal_high kcal (mục tiêu $kcal kcal). Đạm mỗi ngày ít nhất $protein_min g.
 - Ngân sách kcal từng bữa: $shares. Chọn khẩu phần sao cho tổng kcal (kcal × servings) của mỗi bữa gần ngân sách này; thường cần 1.5–2 khẩu phần cơm/món chính cho bữa trưa, tối.
 - Bữa trưa/tối nên gồm món mặn giàu đạm + cơm + rau hoặc canh.
+- Món giàu đạm nhất trong bảng (ưu tiên dùng để đủ đạm mà không thừa kcal): $protein_dishes.
 - Đa dạng (bắt buộc): KHÔNG chép y nguyên một ngày sang ngày khác. Một món chính không quá 3 lần/tuần (cơm, rau, canh được lặp). Cả tuần nên có ít nhất 15 món khác nhau.
 - Tự cộng ước lượng kcal bằng bảng để chọn khẩu phần cho hợp lý; hệ thống sẽ tính lại chính xác.
 $note_block

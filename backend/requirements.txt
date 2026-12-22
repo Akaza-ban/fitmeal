@@ -4,6 +4,10 @@ pydantic>=2.8
 sqlalchemy>=2.0
 openai>=1.40
 python-dotenv>=1.0
+# RAG: BM25 + vector (chromadb, sentence-transformers là tùy chọn)
+numpy>=1.26
+rank_bm25>=0.2
+scikit-learn>=1.4
 # kiểm thử
 pytest>=8
 httpx>=0.27

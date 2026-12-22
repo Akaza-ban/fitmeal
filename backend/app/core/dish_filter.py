@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from app.db.catalog import CatalogStore
-from app.models.enums import MealType
+from app.models.enums import MealType, expand_allergens
 from app.models.schemas import Dish, UserProfile
 
 MIN_PER_MEAL = 5
@@ -16,7 +16,7 @@ class DishFilter:
 
     @staticmethod
     def allowed(d: Dish, p: UserProfile) -> bool:
-        if set(d.allergens) & set(p.allergens):
+        if set(d.allergens) & expand_allergens(p.allergens):
             return False
         if set(d.tags) & set(p.excluded_tags):
             return False

@@ -16,7 +16,9 @@ from app.llm.base import LLMError
 from app.models.enums import PlanMode
 from app.models.schemas import MealPlan, NutritionTarget, Refusal, UserProfile, WorkoutPlan
 from app.pipeline.meal_plan import MealPlanPipeline, PlanningError
-from app.pipeline.profile import ProfilePipeline, ProfileResult
+from app.core.roadmap import build_roadmap
+from app.models.schemas import Roadmap
+from app.pipeline.profile import ProfileForm, ProfilePipeline, ProfileResult
 from app.pipeline.services import Services
 from app.pipeline.workout import WorkoutPipeline
 from app.pipeline.assistant import AssistantService
@@ -52,11 +54,19 @@ class ProfileOut(BaseModel):
     notes: list[str] = []
     meal_plan_id: str | None = None
     workout_plan_id: str | None = None
+    roadmap: Roadmap | None = None
+
+
+def _roadmap(p: UserProfile, t: NutritionTarget | None) -> Roadmap | None:
+    if t is None or p.status.value != "ok":
+        return None
+    return build_roadmap(p, t)
 
 
 def _profile_out(r: ProfileResult) -> ProfileOut:
     return ProfileOut(profile_id=r.profile.id, status=r.profile.status.value, profile=r.profile, target=r.target,
-                      refusal=r.refusal, missing_fields=r.missing_fields, question=r.question, notes=r.notes)
+                      refusal=r.refusal, missing_fields=r.missing_fields, question=r.question, notes=r.notes,
+                      roadmap=_roadmap(r.profile, r.target))
 
 
 @router.post("/profiles", response_model=ProfileOut)
@@ -68,6 +78,12 @@ def create_profile(body: ProfileIn, s: Session = Depends(get_session), svc: Serv
             return _profile_out(ProfilePipeline(svc).create(s, body.text.strip()))
         except LLMError as e:
             raise llm_fail(e)
+
+
+@router.post("/profiles/form", response_model=ProfileOut)
+def create_profile_form(body: ProfileForm, s: Session = Depends(get_session), svc: Services = Depends(get_services)):
+    """Hồ sơ bắt buộc trước khi hỏi đáp: form có cấu trúc, không gọi LLM; trả kèm lộ trình do code tính."""
+    return _profile_out(ProfilePipeline(svc).create_from_form(s, body))
 
 
 @router.post("/profiles/{profile_id}/answer", response_model=ProfileOut)
@@ -89,8 +105,9 @@ def get_profile(profile_id: int, s: Session = Depends(get_session), svc: Service
     if p is None:
         raise not_found("hồ sơ")
     plans = PlanRepository(s, svc.catalog)
+    target = repo.get_target(profile_id)
     return ProfileOut(
-        profile_id=p.id, status=p.status.value, profile=p, target=repo.get_target(profile_id),
+        profile_id=p.id, status=p.status.value, profile=p, target=target, roadmap=_roadmap(p, target),
         refusal=Refusal(code="refused", reason=p.refusal_reason) if p.refusal_reason else None,
         missing_fields=p.missing_fields(), meal_plan_id=plans.latest_meal_plan_id(profile_id),
         workout_plan_id=plans.latest_workout_plan_id(profile_id),

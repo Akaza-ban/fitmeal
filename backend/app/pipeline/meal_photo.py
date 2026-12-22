@@ -16,7 +16,7 @@ from pydantic import BaseModel, Field
 from app.agent.grounding import GroundingChecker, collect_numbers
 from app.core.dish_filter import DishFilter
 from app.core.text import norm
-from app.models.enums import MealType
+from app.models.enums import MealType, expand_allergens
 from app.models.schemas import Dish, NutritionTarget, UserProfile
 from app.rag.documents import ALLERGEN_VI, MEAL_VI
 from app.rag.qa import CITE, clean_followups, meal_budget, pct
@@ -162,7 +162,7 @@ class MealPhotoPipeline:
         a.total["kcal"] = round(a.total["kcal"])
 
         if p is not None:
-            mine = {x.value for x in p.allergens}
+            mine = {x.value for x in expand_allergens(p.allergens)}
             for x in known:
                 bad = [ALLERGEN_VI.get(al, al) for al in x.allergens if al in mine]
                 if bad:

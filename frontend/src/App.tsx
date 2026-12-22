@@ -1,4 +1,5 @@
-// Một màn hình: khung trợ lý hỏi – đáp (RAG) bên trái, hồ sơ và kế hoạch bên phải.
+// Bước 1 (bắt buộc): form hồ sơ → hệ thống tính mục tiêu và lộ trình.
+// Bước 2: khung trợ lý hỏi – đáp (RAG) bên trái, lộ trình + hồ sơ + kế hoạch bên phải.
 // Hệ thống chỉ chạy khi người dùng hỏi; kế hoạch tuần chỉ được lập khi người dùng yêu cầu.
 import { useCallback, useEffect, useState } from "react";
 import { RotateCcw } from "lucide-react";
@@ -6,6 +7,7 @@ import { api, type MealPlan, type ProfileOut, type WorkoutPlan } from "./api";
 import AssistantChat, { LS_MSGS } from "./components/AssistantChat";
 import PlanPanel from "./components/PlanPanel";
 import LlmLogPanel from "./components/LlmLogPanel";
+import OnboardingForm from "./components/OnboardingForm";
 
 const LS_PROFILE = "fitmeal.profile_id";
 const LS_CONV = "fitmeal.conversation_id";
@@ -56,6 +58,18 @@ export default function App() {
     bumpLog();
   }, [mealPlan?.id, workout?.id, bumpLog]);
 
+  // Hồ sơ đầy đủ là điều kiện để bắt đầu hỏi đáp
+  const ready = profile?.status === "ok";
+
+  const onOnboarded = (p: ProfileOut) => {
+    [LS_CONV, LS_MSGS].forEach((k) => localStorage.removeItem(k));
+    setConversationId(null);
+    setMealPlan(null);
+    setWorkout(null);
+    onProfile(p);
+    setSession((x) => x + 1);
+  };
+
   const reset = () => {
     if (!confirm("Bắt đầu lại với hồ sơ mới? Kế hoạch hiện tại vẫn được lưu trong cơ sở dữ liệu.")) return;
     [LS_PROFILE, LS_CONV, LS_MSGS].forEach((k) => localStorage.removeItem(k));
@@ -71,10 +85,7 @@ export default function App() {
       <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-2.5">
           <div className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-lg text-white">🥗</div>
-          <div>
-            <div className="font-semibold leading-tight">FitMeal VN</div>
-            <div className="text-xs text-slate-500">Hỏi – đáp món Việt & bài tập (RAG) · lập kế hoạch khi bạn yêu cầu</div>
-          </div>
+          <div className="font-semibold leading-tight">FitMeal VN</div>
           <div className="ml-auto flex items-center gap-2">
             <button onClick={() => setLogOpen((x) => !x)} className="rounded-lg px-2 py-1 text-xs text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50" title="Nhật ký gọi LLM">
               LLM: {llm ? `${llm.provider} · ${llm.model}` : "mất kết nối"}
@@ -88,7 +99,12 @@ export default function App() {
         </div>
       </header>
 
-      {/* Chưa có hồ sơ: chỉ khung trợ lý, căn giữa. Có hồ sơ: chat trái, kế hoạch phải. */}
+      {/* Chưa có hồ sơ đầy đủ: chỉ form hồ sơ. Có hồ sơ: chat trái, lộ trình + kế hoạch phải. */}
+      {loaded && !ready ? (
+        <main className="flex w-full flex-1 px-4 py-8">
+          <OnboardingForm refused={profile?.status === "refused" ? profile : null} onDone={onOnboarded} />
+        </main>
+      ) : (
       <main className={profile
         ? "mx-auto grid w-full max-w-[1400px] flex-1 gap-5 px-4 py-5 lg:grid-cols-[minmax(360px,5fr)_7fr]"
         : "mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5"}>
@@ -122,6 +138,7 @@ export default function App() {
         </div>
         ) : <Disclaimer />}
       </main>
+      )}
 
       <LlmLogPanel open={logOpen} onClose={() => setLogOpen(false)} tick={logTick} />
     </div>

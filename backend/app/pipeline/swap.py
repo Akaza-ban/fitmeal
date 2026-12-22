@@ -5,9 +5,10 @@ import itertools
 
 from sqlalchemy.orm import Session
 
-from app.core.text import fmt_num
+from app.core.dish_filter import DishFilter
+from app.core.text import fmt_num, norm
 from app.db.repos import PlanRepository
-from app.models.enums import MEAL_LABELS_VI, SERVING_STEPS, MealType, PlanStatus
+from app.models.enums import MEAL_LABELS_VI, SERVING_STEPS, MealType, PlanStatus, expand_allergens
 from app.models.schemas import (
     MealItemDraft,
     MealPlan,
@@ -17,8 +18,9 @@ from app.models.schemas import (
     SwapDraft,
     UserProfile,
 )
-from app.pipeline.meal_plan import dish_table
+from app.pipeline.meal_plan import boost_protein, dish_table
 from app.pipeline.services import Services
+from app.rag.documents import ALLERGEN_VI, TAG_VI
 
 TOP_CANDIDATES = 15
 
@@ -28,6 +30,21 @@ class SwapError(Exception):
 
 
 class SwapService:
+    def blocked_requests(self, request: str, p: UserProfile) -> list[str]:
+        """Món người dùng gọi tên trong yêu cầu nhưng hồ sơ không cho ăn (dị ứng / không ăn / vượt ngân sách)."""
+        r = f" {norm(request)} "
+        mine = expand_allergens(p.allergens)
+        notes: list[str] = []
+        for d in sorted(self.svc.catalog.all_dishes(), key=lambda x: -len(x.name)):
+            if f" {norm(d.name)} " not in r or DishFilter.allowed(d, p):
+                continue
+            why = [ALLERGEN_VI.get(a.value, a.value) for a in d.allergens if a in mine]
+            why += [TAG_VI.get(x.value, x.value) for x in d.tags if x in set(p.excluded_tags)]
+            reason = f"có {', '.join(why)} mà bạn đã khai báo dị ứng / không ăn" if why else "vượt ngân sách mỗi món của bạn"
+            notes.append(f"Không thể dùng “{d.name}” vì món này {reason}.")
+            r = r.replace(f" {norm(d.name)} ", " ")
+        return notes
+
     def __init__(self, svc: Services):
         self.svc = svc
 
@@ -88,6 +105,10 @@ class SwapService:
                 break
             user += "\n\nLần trước có mã món ngoài danh sách ứng viên. Chỉ dùng mã trong danh sách."
         reason = draft.reason if draft else "Chọn món ứng viên gần ngân sách kcal nhất."
+        blocked = self.blocked_requests(request, p)
+        if blocked:
+            # lý do của LLM có thể nhắc lại món bị cấm: thay bằng thông báo do code viết
+            reason = " ".join(blocked) + " Đã chọn món khác phù hợp với hồ sơ thay thế."
         items = draft.items if draft else [MealItemDraft(dish_id=cands[0].id, servings=1)]
         items = self._fit_servings(dayobj, meal, items, t)
         new_items = [self.svc.calc.item(i.dish_id, i.servings) for i in items]
@@ -95,6 +116,8 @@ class SwapService:
                         if m.meal == meal else m for m in dayobj.meals]
         new_day = self.svc.calc.recompute_day(dayobj)
         days = [new_day if d.day == day else d for d in plan.days]
+        # Bữa mới làm ngày thiếu đạm: cân lại bằng các bữa khác, giữ nguyên bữa người dùng vừa chọn
+        days = boost_protein(self.svc, days, t, self.svc.dish_filter.filter(p), only_day=day, locked_meals={meal})
         report = self.svc.validator.validate(days, t, p)
         new = MealPlan(
             profile_id=plan.profile_id, parent_plan_id=plan.id, version=plan.version + 1, mode=plan.mode,

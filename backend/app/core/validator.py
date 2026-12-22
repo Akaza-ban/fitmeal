@@ -5,7 +5,7 @@ from collections import Counter
 
 from app.core.nutrition import expected_meals
 from app.db.catalog import CatalogStore
-from app.models.enums import MEAL_LABELS_VI
+from app.models.enums import MEAL_LABELS_VI, expand_allergens
 from app.models.schemas import (
     NutritionTarget,
     PlanDay,
@@ -55,7 +55,7 @@ class MealPlanValidator:
                                        message=f"Ngày {day.day}, {MEAL_LABELS_VI[m.meal]}: mã món “{it.dish_id}” "
                                                f"không có trong danh sách. Chỉ được dùng mã trong bảng món."))
                     continue
-                bad_a = set(d.allergens) & set(p.allergens)
+                bad_a = set(d.allergens) & expand_allergens(p.allergens)
                 if bad_a:
                     v.append(Violation(code="ALLERGEN", severity="error", day=day.day, meal=m.meal,
                                        message=f"Ngày {day.day}: “{d.name}” chứa chất gây dị ứng "

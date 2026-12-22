@@ -19,6 +19,21 @@ class Allergen(StrEnum):
     gluten = "gluten"
 
 
+# "Hải sản" là nhóm bao trùm: dị ứng hải sản thì loại cả cá lẫn giáp xác/nhuyễn thể,
+# kể cả khi món chỉ được gắn nhãn "fish" hoặc "shellfish".
+ALLERGEN_IMPLIES: dict[Allergen, set[Allergen]] = {
+    Allergen.seafood: {Allergen.fish, Allergen.shellfish},
+}
+
+
+def expand_allergens(allergens) -> set[Allergen]:
+    """Mở rộng danh sách dị ứng của người dùng theo ALLERGEN_IMPLIES."""
+    out = {Allergen(a) for a in allergens}
+    for a in list(out):
+        out |= ALLERGEN_IMPLIES.get(a, set())
+    return out
+
+
 class FoodTag(StrEnum):
     pork = "pork"
     beef = "beef"
