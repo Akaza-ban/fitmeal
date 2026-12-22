@@ -55,3 +55,50 @@ def test_swap_reports_blocked_dish(catalog):
     assert len(notes) == 1 and fish.name in notes[0] and "cá" in notes[0]
     assert svc.blocked_requests("Đổi sang gà luộc bỏ da", p) == []
     assert svc.blocked_requests(f"Đổi sang {fish.name}", profile(allergens=[])) == []
+
+
+def test_swap_respects_weekly_repeat(catalog, session):
+    """Đổi bữa không được đẩy một món chính lên quá MAX_REPEAT ngày/tuần."""
+    import copy
+
+    from app.core.validator import MAX_REPEAT
+    from app.pipeline.meal_plan import MealPlanPipeline, week_counts
+    from app.pipeline.swap import SwapService
+    from tests.conftest import ScriptedLLM, make_services
+    from tests.test_pipeline import saved_profile, tpl
+
+    llm = ScriptedLLM({"draft_meal_plan": [{"days": [{**copy.deepcopy(tpl(d)), "day": d} for d in range(1, 8)]}]})
+    svc = make_services(catalog, llm)
+    p, t = saved_profile(session, svc)
+    plan = MealPlanPipeline(svc).generate(session, p, t)
+    hot = max(week_counts(plan.days, catalog).items(), key=lambda kv: kv[1])
+    assert hot[1] == MAX_REPEAT
+    day = next(d.day for d in plan.days if hot[0] not in {i.dish_id for m in d.meals for i in m.items})
+    # LLM cố chọn đúng món đã đủ số lần
+    llm.scripts["swap_meal"] = [{"items": [{"dish_id": hot[0], "servings": 1}], "reason": "thích"}] * 2
+    new, _ = SwapService(svc).swap(session, plan.id, day, "lunch", "đổi món", p, t)
+    assert week_counts(new.days, catalog).get(hot[0], 0) <= MAX_REPEAT
+    assert not any(v.code == "REPEATED_DISH" for v in new.report.violations)
+
+
+def test_swap_tops_up_too_light_meal(catalog, session):
+    """LLM chỉ chọn canh + cơm cho bữa trưa: giữ các món đó và thêm một món chính để ngày hợp lệ."""
+    import copy
+
+    from app.pipeline.meal_plan import MealPlanPipeline
+    from app.pipeline.swap import SwapService
+    from tests.conftest import ScriptedLLM, make_services
+    from tests.test_pipeline import saved_profile, tpl
+
+    llm = ScriptedLLM({"draft_meal_plan": [{"days": [{**copy.deepcopy(tpl(d)), "day": d} for d in range(1, 8)]}]})
+    svc = make_services(catalog, llm)
+    p, t = saved_profile(session, svc, age=25, weight_kg=78, height_cm=170)
+    plan = MealPlanPipeline(svc).generate(session, p, t)
+    light = [{"dish_id": "canh_rau_ngot", "servings": 1}, {"dish_id": "com_gao_lut", "servings": 1}]
+    llm.scripts["swap_meal"] = [{"items": light, "reason": "ít dầu mỡ"}] * 2
+    new, _ = SwapService(svc).swap(session, plan.id, 2, "lunch", "món ít dầu mỡ", p, t)
+    lunch = next(m for m in new.days[1].meals if m.meal.value == "lunch")
+    ids = {i.dish_id for i in lunch.items}
+    assert {"canh_rau_ngot", "com_gao_lut"} <= ids and len(ids) == 3
+    errs = [v for v in new.report.violations if v.severity == "error"]
+    assert not errs, errs
