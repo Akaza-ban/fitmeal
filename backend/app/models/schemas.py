@@ -144,13 +144,26 @@ class NutritionTarget(BaseModel):
     clamped: bool = False
     notes: list[str] = []
 
+    # Biên kcal ngày theo hướng mục tiêu (suy từ kcal so với TDEE, không cần lưu thêm cột):
+    # - đang thâm hụt (giảm mỡ): được thiếu 10 % nhưng chỉ được thừa 5 %, để không ăn mất phần thâm hụt;
+    # - đang dư (tăng cơ): được thừa 10 % nhưng chỉ được thiếu 5 %, để đủ năng lượng tăng cơ;
+    # - giữ cân: ±10 %.
     @property
     def kcal_low(self) -> float:
-        return self.kcal * 0.9
+        return self.kcal * (0.95 if self.kcal > self.tdee + 1 else 0.90)
 
     @property
     def kcal_high(self) -> float:
-        return self.kcal * 1.1
+        return self.kcal * (1.05 if self.kcal < self.tdee - 1 else 1.10)
+
+    @property
+    def protein_min(self) -> float:
+        return self.protein_g * 0.90
+
+    @property
+    def protein_max(self) -> float:
+        """Trần đạm/ngày: 130 % mục tiêu. Dư hơn thì đạm đang chiếm chỗ tinh bột/năng lượng."""
+        return self.protein_g * 1.30
 
 
 class Refusal(BaseModel):

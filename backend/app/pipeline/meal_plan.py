@@ -93,6 +93,36 @@ def boost_protein(svc: Services, days: list[PlanDay], t: NutritionTarget, candid
     return out
 
 
+NUTRITION_CODES = ("KCAL_OUT_OF_RANGE", "PROTEIN_LOW", "PROTEIN_HIGH")
+
+
+def rebalance(svc: Services, days: list[PlanDay], t: NutritionTarget, candidates: list[Dish],
+              only_day: int | None = None, locked_meals: set | None = None, polish: bool = True) -> list[PlanDay]:
+    """Chạy PortionScaler.rebalance_day cho các ngày còn vi phạm kcal/đạm (kể cả dư đạm).
+    polish=True: cả ngày đã hợp lệ nhưng sát mép biên hoặc có một bữa lệch quá xa ngân sách của bữa.
+    Hai lượt: sửa ngày có lỗi trước (để chúng được dùng lượt lặp món trong tuần trước), rồi mới tinh chỉnh."""
+    from app.core.nutrition import meal_shares
+
+    def rank(d: PlanDay) -> tuple:
+        T = d.totals
+        shares = meal_shares(len(d.meals))
+        budgets = [shares.get(m.meal, 1 / len(d.meals)) * t.kcal for m in d.meals]
+        return svc.scaler._rank((T.kcal, T.protein_g, T.carb_g, T.fat_g), t, [m.totals.kcal for m in d.meals], budgets)
+
+    out = list(days)
+    for fixing in (True, False):
+        if not fixing and not polish:
+            break
+        for i, d in enumerate(out):
+            if only_day is not None and d.day != only_day:
+                continue
+            outer, inner, _ = rank(d)
+            if (fixing and outer == 0) or (not fixing and inner == 0):
+                continue
+            out[i] = svc.scaler.rebalance_day(d, t, candidates, week_counts(out, svc.catalog), locked_meals)
+    return out
+
+
 def protein_dishes(candidates: list[Dish], n: int = 10) -> str:
     """Gợi ý cho LLM: các món ứng viên giàu đạm nhất (g đạm / 100 kcal)."""
     top = sorted((d for d in candidates if d.kcal > 0), key=lambda d: -d.protein_g / d.kcal)[:n]
@@ -119,8 +149,8 @@ class MealPlanPipeline:
         shares = meal_shares(p.meals_per_day)
         return dict(
             meals=", ".join(m.value for m in meals),
-            kcal=fmt_num(t.kcal), kcal_low=fmt_num(t.kcal * 0.9), kcal_high=fmt_num(t.kcal * 1.1),
-            protein_min=fmt_num(t.protein_g * 0.9),
+            kcal=fmt_num(t.kcal), kcal_low=fmt_num(t.kcal_low), kcal_high=fmt_num(t.kcal_high),
+            protein_min=fmt_num(t.protein_min), protein_max=fmt_num(t.protein_max),
             shares=", ".join(f"{m.value} ≈ {fmt_num(t.kcal * s)} kcal" for m, s in shares.items()),
             table=dish_table(candidates),
             protein_dishes=protein_dishes(candidates),
@@ -288,11 +318,13 @@ class MealPlanPipeline:
                 diversified = True
                 days = svc.calc.compute_plan(draft)
                 report = relax_repeats(svc.validator.validate(days, t, p))
-            if not report.valid and any(v.code in ("KCAL_OUT_OF_RANGE", "PROTEIN_LOW") for v in report.violations):
+            if not report.valid and any(v.code in NUTRITION_CODES for v in report.violations):
                 logged += [(rounds, v) for v in report.violations]
                 days = svc.scaler.scale(days, t)
                 # Chỉnh khẩu phần chưa đủ đạm (mọi món đều ít đạm, kcal sát trần): đổi sang món giàu đạm hơn
                 days = boost_protein(svc, days, t, candidates)
+                # Còn lệch (dư đạm, kcal ra ngoài biên theo mục tiêu...): cân bằng tổng hợp
+                days = rebalance(svc, days, t, candidates)
                 report = svc.validator.validate(days, t, p)
                 if diversified:
                     report = relax_repeats(report)

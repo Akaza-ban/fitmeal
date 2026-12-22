@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, MessageSquareText, RefreshCw, Salad, ShieldCheck, Wrench } from "lucide-react";
-import { DAY_SHORT, DAY_VI, MEAL_VI, api, fmt, type MealPlan, type ProfileOut } from "../api";
+import { DAY_SHORT, DAY_VI, MEAL_VI, api, bandLabel, fmt, kcalBand, proteinBand, type MealPlan, type ProfileOut } from "../api";
 import { Badge, Button, Card, Empty, ErrorBox, Stat, TargetBar, cx } from "./ui";
 import { MacroBars } from "./ProfileSummary";
 
@@ -46,7 +46,8 @@ export default function MealPlanView({ profile, plan, onPlan, onAskAssistant }: 
   const dayViolations = plan.report?.violations.filter((v) => v.day === d.day) ?? [];
   const weekWarnings = plan.report?.violations.filter((v) => v.day === null) ?? [];
   const avg = plan.days.reduce((s, x) => s + x.totals.kcal, 0) / plan.days.length;
-  const inRange = plan.days.filter((x) => x.totals.kcal >= target.kcal * 0.9 && x.totals.kcal <= target.kcal * 1.1).length;
+  const band = kcalBand(target);
+  const inRange = plan.days.filter((x) => x.totals.kcal >= band[0] && x.totals.kcal <= band[1]).length;
 
   const askSwap = (meal: string) => {
     onAskAssistant(`Đổi ${MEAL_VI[meal as keyof typeof MEAL_VI].toLowerCase()} ${DAY_VI[d.day]} sang món khác nhẹ bụng hơn`);
@@ -67,14 +68,14 @@ export default function MealPlanView({ profile, plan, onPlan, onAskAssistant }: 
       <ErrorBox message={error} />
 
       <div className="grid gap-3 sm:grid-cols-4">
-        <Stat label="Ngày đạt ±10% kcal" value={`${inRange}/7`} sub={`mục tiêu ${fmt(target.kcal)} kcal`} />
+        <Stat label={`Ngày đạt biên kcal (${bandLabel(target)})`} value={`${inRange}/7`} sub={`mục tiêu ${fmt(target.kcal)} kcal`} />
         <Stat label="Trung bình / ngày" value={`${fmt(avg)} kcal`} />
         <Stat label="Số món khác nhau" value={plan.distinct_dishes} sub="mục tiêu ≥ 15" />
         <Stat label="Vòng LLM tự sửa" value={plan.report?.repair_rounds ?? 0} sub={plan.report?.fallback_scaled ? "có chỉnh khẩu phần bằng code" : "không cần chỉnh khẩu phần"} />
       </div>
 
-      <Card title="Tổng kcal từng ngày (vùng xanh = ±10% mục tiêu)">
-        <WeekChart days={plan.days.map((x) => ({ day: x.day, kcal: x.totals.kcal, errors: errorsByDay.get(x.day) ?? 0 }))} target={target.kcal} selected={d.day} onSelect={setDay} />
+      <Card title={`Tổng kcal từng ngày (vùng xanh = ${bandLabel(target)} mục tiêu)`}>
+        <WeekChart days={plan.days.map((x) => ({ day: x.day, kcal: x.totals.kcal, errors: errorsByDay.get(x.day) ?? 0 }))} target={target.kcal} band={band} selected={d.day} onSelect={setDay} />
       </Card>
 
       <div className="grid gap-6 lg:grid-cols-3">
@@ -122,8 +123,8 @@ export default function MealPlanView({ profile, plan, onPlan, onAskAssistant }: 
         <div className="space-y-4">
           <Card title={`Tổng ${DAY_VI[d.day]}`}>
             <div className="space-y-3 text-sm">
-              <Row label="Năng lượng" value={`${fmt(d.totals.kcal)} / ${fmt(target.kcal)} kcal`}><TargetBar value={d.totals.kcal} target={target.kcal} /></Row>
-              <Row label="Đạm" value={`${fmt(d.totals.protein_g)} / ${fmt(target.protein_g)} g`}><TargetBar value={d.totals.protein_g} target={target.protein_g} tol={0.15} /></Row>
+              <Row label="Năng lượng" value={`${fmt(d.totals.kcal)} / ${fmt(target.kcal)} kcal`}><TargetBar value={d.totals.kcal} target={target.kcal} band={band} unit=" kcal" /></Row>
+              <Row label="Đạm" value={`${fmt(d.totals.protein_g)} / ${fmt(target.protein_g)} g`}><TargetBar value={d.totals.protein_g} target={target.protein_g} band={proteinBand(target)} unit=" g" /></Row>
               <MacroBars p={d.totals.protein_g} c={d.totals.carb_g} f={d.totals.fat_g} />
               {d.totals.price_vnd > 0 && <p className="text-xs text-slate-500">Chi phí ước tính: {fmt(d.totals.price_vnd)} đ</p>}
             </div>
@@ -163,19 +164,19 @@ export function PlanStatus({ plan }: { plan: MealPlan }) {
   return <Badge tone="red"><AlertTriangle className="h-3 w-3" /> Còn lỗi</Badge>;
 }
 
-function WeekChart({ days, target, selected, onSelect }: { days: { day: number; kcal: number; errors: number }[]; target: number; selected: number; onSelect: (d: number) => void }) {
+function WeekChart({ days, target, band, selected, onSelect }: { days: { day: number; kcal: number; errors: number }[]; target: number; band: [number, number]; selected: number; onSelect: (d: number) => void }) {
   const max = Math.max(target * 1.3, ...days.map((d) => d.kcal));
   const H = 140;
   const y = (v: number) => H - (v / max) * H;
   return (
     <div className="relative" style={{ height: H + 24 }}>
-      <div className="absolute inset-x-0 rounded bg-emerald-50" style={{ top: y(target * 1.1), height: y(target * 0.9) - y(target * 1.1) }} />
+      <div className="absolute inset-x-0 rounded bg-emerald-50" style={{ top: y(band[1]), height: y(band[0]) - y(band[1]) }} />
       <div className="absolute inset-x-0 border-t border-dashed border-emerald-400" style={{ top: y(target) }}>
         <span className="absolute -top-4 right-0 text-[10px] text-emerald-700">{fmt(target)} kcal</span>
       </div>
       <div className="absolute inset-x-0 bottom-6 top-0 flex items-end justify-around gap-3 px-2">
         {days.map((d) => {
-          const ok = d.kcal >= target * 0.9 && d.kcal <= target * 1.1;
+          const ok = d.kcal >= band[0] && d.kcal <= band[1];
           return (
             <button key={d.day} onClick={() => onSelect(d.day)} className="group relative flex h-full w-full max-w-12 flex-col justify-end">
               <span className="mb-1 text-center text-[10px] text-slate-500">{fmt(d.kcal)}</span>

@@ -259,7 +259,7 @@ class SwapArgs(BaseModel):
 
 class SwapMealTool(Tool):
     name = "swap_meal"
-    description = "Đổi một bữa của một ngày theo yêu cầu tự do; hệ thống giữ tổng kcal của ngày trong ±10% mục tiêu."
+    description = "Đổi một bữa của một ngày theo yêu cầu tự do; hệ thống giữ tổng kcal và đạm của ngày trong biên mục tiêu."
     args_model = SwapArgs
 
     def __init__(self, service: SwapService):

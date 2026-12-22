@@ -14,7 +14,7 @@ from app.models.schemas import (
     Violation,
 )
 
-KCAL_TOL = 0.10
+KCAL_TOL = 0.10  # biên rộng nhất; biên thực tế theo mục tiêu: NutritionTarget.kcal_low / kcal_high
 PROTEIN_MIN_RATIO = 0.90
 MACRO_DRIFT = 0.20
 MIN_VARIETY = 15
@@ -69,7 +69,7 @@ class MealPlanValidator:
                     v.append(Violation(code="WRONG_MEAL_TYPE", severity="warning", day=day.day, meal=m.meal,
                                        message=f"Ngày {day.day}: “{d.name}” thường không dùng cho "
                                                f"{MEAL_LABELS_VI[m.meal].lower()}."))
-        lo, hi = t.kcal * (1 - KCAL_TOL), t.kcal * (1 + KCAL_TOL)
+        lo, hi = t.kcal_low, t.kcal_high
         k = day.totals.kcal
         if not lo <= k <= hi:
             gap = (lo - k) if k < lo else (k - hi)
@@ -86,6 +86,14 @@ class MealPlanValidator:
                 message=f"Ngày {day.day}: đạm {_fmt(day.totals.protein_g)} g, cần ít nhất "
                         f"{_fmt(t.protein_g * PROTEIN_MIN_RATIO)} g. Hãy chọn thêm món giàu đạm (thịt nạc, cá, trứng, đậu phụ).",
                 actual=day.totals.protein_g, expected=f">= {round(t.protein_g * PROTEIN_MIN_RATIO)} g",
+            ))
+        if day.totals.protein_g > t.protein_max:
+            v.append(Violation(
+                code="PROTEIN_HIGH", severity="error", day=day.day,
+                message=f"Ngày {day.day}: đạm {_fmt(day.totals.protein_g)} g, tối đa {_fmt(t.protein_max)} g "
+                        f"(mục tiêu {_fmt(t.protein_g)} g). Hãy giảm khẩu phần thịt/cá và tăng cơm, bún, khoai "
+                        f"để giữ đủ kcal.",
+                actual=day.totals.protein_g, expected=f"<= {round(t.protein_max)} g",
             ))
         for name, actual, target in (("tinh bột", day.totals.carb_g, t.carb_g), ("chất béo", day.totals.fat_g, t.fat_g)):
             if target > 0 and abs(actual - target) / target > MACRO_DRIFT:

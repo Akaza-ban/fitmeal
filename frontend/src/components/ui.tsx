@@ -67,17 +67,23 @@ export function Empty({ icon, title, children }: { icon: ReactNode; title: strin
   );
 }
 
-/** Thanh tiến độ so với mục tiêu, tô vùng ±10%. */
-export function TargetBar({ value, target, tol = 0.1 }: { value: number; target: number; tol?: number }) {
-  const max = target * 1.3;
+/** Thanh tiến độ so với mục tiêu: tô vùng hợp lệ [band[0], band[1]] (mặc định ±10%), vạch đậm tại mục tiêu. */
+export function TargetBar({ value, target, band, unit = "" }: { value: number; target: number; band?: [number, number]; unit?: string }) {
+  const [bLo, bHi] = band ?? [target * 0.9, target * 1.1];
+  const max = Math.max(target * 1.3, bHi * 1.1);
   const pct = Math.min(100, (value / max) * 100);
-  const lo = ((target * (1 - tol)) / max) * 100;
-  const hi = ((target * (1 + tol)) / max) * 100;
-  const ok = value >= target * (1 - tol) && value <= target * (1 + tol);
+  const lo = (bLo / max) * 100;
+  const hi = (bHi / max) * 100;
+  const tgt = (target / max) * 100;
+  const ok = value >= bLo && value <= bHi;
+  const n = (x: number) => Math.round(x).toLocaleString("vi-VN");
   return (
-    <div className="relative h-2 w-full rounded-full bg-slate-100">
-      <div className="absolute inset-y-0 rounded-full bg-emerald-100" style={{ left: `${lo}%`, width: `${hi - lo}%` }} />
+    <div className="relative h-2 w-full rounded-full bg-slate-100" role="img"
+      aria-label={`${n(value)}${unit} trên mục tiêu ${n(target)}${unit}, vùng hợp lệ ${n(bLo)}–${n(bHi)}${unit}`}
+      title={`Mục tiêu ${n(target)}${unit} · vùng hợp lệ ${n(bLo)}–${n(bHi)}${unit}`}>
+      <div className="absolute inset-y-0 rounded-full bg-emerald-200" style={{ left: `${lo}%`, width: `${hi - lo}%` }} />
       <div className={cx("absolute inset-y-0 left-0 rounded-full", ok ? "bg-emerald-500" : "bg-amber-500")} style={{ width: `${pct}%` }} />
+      <div className="absolute -inset-y-1 w-0.5 -translate-x-1/2 rounded-full bg-slate-700 ring-1 ring-white" style={{ left: `${tgt}%` }} />
     </div>
   );
 }

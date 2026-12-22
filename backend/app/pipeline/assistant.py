@@ -79,8 +79,8 @@ def plan_reply(meal: MealPlan | None, workout: WorkoutPlan | None, errors: list[
     lines = []
     if meal:
         t = meal.target
-        ok = sum(1 for d in meal.days if t and t.kcal * 0.9 <= d.totals.kcal <= t.kcal * 1.1)
-        lines.append(f"• Thực đơn 7 ngày: {ok}/7 ngày trong khoảng ±10% kcal, {meal.distinct_dishes} món khác nhau.")
+        ok = sum(1 for d in meal.days if t and t.kcal_low <= d.totals.kcal <= t.kcal_high)
+        lines.append(f"• Thực đơn 7 ngày: {ok}/7 ngày đạt biên kcal, {meal.distinct_dishes} món khác nhau.")
     if workout:
         days = ", ".join(DAY_SHORT[x.session_day] for x in workout.sessions)
         lines.append(f"• Lịch tập: {len(workout.sessions)} buổi/tuần" + (f" ({days})." if days else "."))

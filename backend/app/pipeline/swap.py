@@ -18,8 +18,8 @@ from app.models.schemas import (
     SwapDraft,
     UserProfile,
 )
-from app.core.validator import KCAL_TOL, MAX_REPEAT, PROTEIN_MIN_RATIO, is_side_dish
-from app.pipeline.meal_plan import boost_protein, dish_table, week_counts
+from app.core.validator import MAX_REPEAT, is_side_dish
+from app.pipeline.meal_plan import boost_protein, dish_table, rebalance, week_counts
 from app.pipeline.services import Services
 from app.rag.documents import ALLERGEN_VI, TAG_VI
 
@@ -69,7 +69,7 @@ class SwapService:
         k0 = sum(m.totals.kcal for m in others) + sum(self.svc.catalog.dish(i.dish_id).kcal * i.servings for i in items)
         p0 = sum(m.totals.protein_g for m in others) + sum(self.svc.catalog.dish(i.dish_id).protein_g * i.servings
                                                           for i in items)
-        lo, hi, need = t.kcal * (1 - KCAL_TOL), t.kcal * (1 + KCAL_TOL), t.protein_g * PROTEIN_MIN_RATIO
+        lo, hi, need = t.kcal_low, t.kcal_high, t.protein_min
         if lo <= k0 <= hi and p0 >= need:
             return items
         if k0 > hi:
@@ -152,7 +152,10 @@ class SwapService:
         new_day = self.svc.calc.recompute_day(dayobj)
         days = [new_day if d.day == day else d for d in plan.days]
         # Bữa mới làm ngày thiếu đạm: cân lại bằng các bữa khác, giữ nguyên bữa người dùng vừa chọn
-        days = boost_protein(self.svc, days, t, self.svc.dish_filter.filter(p), only_day=day, locked_meals={meal})
+        allowed = self.svc.dish_filter.filter(p)
+        days = boost_protein(self.svc, days, t, allowed, only_day=day, locked_meals={meal})
+        # chỉ sửa khi ngày còn lỗi: người dùng chỉ yêu cầu đổi một bữa, không tự ý chỉnh các bữa khác
+        days = rebalance(self.svc, days, t, allowed, only_day=day, locked_meals={meal}, polish=False)
         report = self.svc.validator.validate(days, t, p)
         new = MealPlan(
             profile_id=plan.profile_id, parent_plan_id=plan.id, version=plan.version + 1, mode=plan.mode,

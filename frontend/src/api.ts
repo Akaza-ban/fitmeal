@@ -32,6 +32,23 @@ export interface NutritionTarget {
   notes: string[];
 }
 
+/** Biên kcal ngày theo hướng mục tiêu, khớp backend (NutritionTarget.kcal_low / kcal_high):
+ *  thâm hụt (giảm mỡ) −10 %…+5 %, dư (tăng cơ) −5 %…+10 %, giữ cân ±10 %. */
+export function kcalBand(t: Pick<NutritionTarget, "kcal" | "tdee">): [number, number] {
+  return [t.kcal * (t.kcal > t.tdee + 1 ? 0.95 : 0.9), t.kcal * (t.kcal < t.tdee - 1 ? 1.05 : 1.1)];
+}
+
+/** Biên đạm ngày: 90 %…130 % mục tiêu (khớp PROTEIN_LOW / PROTEIN_HIGH). */
+export function proteinBand(t: Pick<NutritionTarget, "protein_g">): [number, number] {
+  return [t.protein_g * 0.9, t.protein_g * 1.3];
+}
+
+/** Mô tả ngắn biên kcal, ví dụ "−10%…+5%". */
+export function bandLabel(t: Pick<NutritionTarget, "kcal" | "tdee">): string {
+  const [lo, hi] = kcalBand(t);
+  return `−${Math.round((1 - lo / t.kcal) * 100)}%…+${Math.round((hi / t.kcal - 1) * 100)}%`;
+}
+
 export interface ProfileOut {
   profile_id: number;
   status: "ok" | "incomplete" | "refused";
