@@ -84,3 +84,19 @@ def test_form_api_returns_roadmap(tmp_path):
         again = c.get(f"/api/profiles/{r['profile_id']}").json()
         assert again["roadmap"]["target_weight_kg"] == r["roadmap"]["target_weight_kg"]
         assert c.post("/api/profiles/form", json={**body, "age": 5}).status_code == 422
+
+
+def test_lose_fat_near_underweight_has_no_upward_target():
+    from app.core.nutrition import NutritionCalculator
+    from app.core.roadmap import build_roadmap
+    from app.models.schemas import UserProfile
+
+    for w in (47.6, 48.0, 48.5):  # BMI 18,6–18,9 với chiều cao 160 cm
+        p = UserProfile(age=22, sex="female", weight_kg=w, height_cm=160, goal="lose_fat", status="ok")
+        r = build_roadmap(p, NutritionCalculator.compute_target(p))
+        assert r.target_weight_kg <= w and all(c.weight_kg <= w for c in r.checkpoints)
+        if r.target_weight_kg == w:
+            assert r.rate_kg_per_week == 0 and any("sát ngưỡng thiếu cân" in n for n in r.notes)
+    p = UserProfile(age=22, sex="female", weight_kg=55, height_cm=160, goal="lose_fat", status="ok")
+    r = build_roadmap(p, NutritionCalculator.compute_target(p))
+    assert r.target_weight_kg < 55 and r.rate_kg_per_week < 0  # BMI bình thường vẫn có lộ trình giảm nhẹ

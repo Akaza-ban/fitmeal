@@ -51,7 +51,9 @@ def suggest_target(p: UserProfile) -> float:
         t = max(w * 0.95, _w_at(20, h))
         if t >= w - 0.5:
             t = w - 1
-        return round(max(t, lo + 0.5), 1)
+        t = max(t, lo + 0.5)
+        # Sát cận dưới vùng khỏe mạnh (BMI ≈ 18,5–19): không còn chỗ giảm an toàn → giữ nguyên cân nặng
+        return round(t if t <= w - 0.3 else w, 1)
     if p.goal == Goal.gain_muscle:
         t = min(w + max(2.0, w * 0.04), _w_at(24.9, h))
         return round(t if t > w else w + 1, 1)
@@ -114,8 +116,13 @@ def build_roadmap(p: UserProfile, t: NutritionTarget, today: date | None = None)
         target = round(w0, 1)
 
     rate = _rate(p, t)
+    no_room = p.goal == Goal.lose_fat and target >= w0 - 0.05
+    if no_room:
+        notes.append(f"BMI {_vi(b)} đã sát ngưỡng thiếu cân (18,5) nên không nên giảm cân thêm. Lộ trình chuyển sang giữ "
+                     f"cân ở {w0:g} kg, ưu tiên tập sức mạnh để săn chắc; nên ăn quanh mức TDEE ({round(t.tdee)} kcal).")
+        rate, target = 0.0, round(w0, 1)
     delta = target - w0
-    if p.goal == Goal.maintain or abs(delta) < 0.05:
+    if p.goal == Goal.maintain or no_room or abs(delta) < 0.05:
         weeks = MAINTAIN_WEEKS
         rate = 0.0
     elif rate == 0:

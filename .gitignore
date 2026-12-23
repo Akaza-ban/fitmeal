@@ -9,3 +9,4 @@ backend/eval/results/eval.db
 frontend/node_modules/
 frontend/dist/
 backend/.rag_index/
+demo_anh/

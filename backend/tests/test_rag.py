@@ -188,3 +188,13 @@ def test_invented_exercise_dose_is_stripped(catalog):
                                        "sources": ["Mountain_Climbers"], "found": True}]})
     res = RagQA(make_services(catalog, llm)).answer("Bài tập giảm mỡ bụng tại nhà")
     assert "phút" not in res.reply and "**Với bạn:** Giữ lưng thẳng." in res.reply and res.grounded is False
+
+
+def test_dish_blocked_by_profile_is_explained(svc):
+    p = profile(allergens=["peanut"], excluded_tags=["beef"])
+    qa = RagQA(svc)
+    assert [d.id for d, why in qa.blocked_by_profile("Phở bò bao nhiêu kcal?", p)] == ["pho_bo"]
+    assert "thịt bò" in qa.blocked_by_profile("Phở bò bao nhiêu kcal?", p)[0][1]
+    res = qa.answer("Phở bò bao nhiêu kcal?", p, None)
+    assert res.found and res.hits[0].id == "pho_bo"
+    assert qa.blocked_by_profile("Phở gà bao nhiêu kcal?", p) == []

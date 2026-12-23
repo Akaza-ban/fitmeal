@@ -13,6 +13,8 @@ from pydantic import BaseModel
 
 from app.agent.grounding import GroundingChecker, collect_numbers
 from app.core.dish_filter import DishFilter
+from app.models.enums import expand_allergens
+from app.rag.documents import ALLERGEN_VI, TAG_VI
 from app.core.text import norm
 from app.core.nutrition import meal_shares
 from app.models.enums import LEVEL_RANK, MealType
@@ -73,6 +75,7 @@ class QAResult:
     grounded: bool = True
     constraints: dict = field(default_factory=dict)
     followups: list[str] = field(default_factory=list)
+    facts: list[str] = field(default_factory=list)  # số liệu code tính đưa cho LLM (eval dùng để chấm)
 
 
 class RagQA:
@@ -143,11 +146,30 @@ class RagQA:
             facts.append(line)
         return facts
 
-    def answer(self, question: str, p: UserProfile | None = None, t: NutritionTarget | None = None) -> QAResult:
+    def blocked_by_profile(self, question: str, p: UserProfile | None) -> list[tuple]:
+        """Món được nhắc đích danh trong câu hỏi nhưng bị hồ sơ loại (dị ứng / không ăn / quá ngân sách)."""
+        if p is None:
+            return []
+        q = f" {norm(question)} "
+        out = []
+        for d in self.svc.catalog.all_dishes():
+            name = norm(re.sub(r"\(.*?\)", "", d.name)).strip()
+            if f" {name} " not in q or DishFilter.allowed(d, p):
+                continue
+            why = [f"dị ứng {ALLERGEN_VI.get(a.value, a.value)}" for a in d.allergens if a in expand_allergens(p.allergens)]
+            why += [f"không ăn {TAG_VI.get(x.value, x.value)}" for x in d.tags if x in p.excluded_tags]
+            out.append((d, ", ".join(why) or "vượt ngân sách ăn mỗi ngày"))
+        return out
+
+    def retrieve(self, question: str, p: UserProfile | None = None) -> tuple[QueryConstraints, list[Hit], list[tuple]]:
+        """Phần truy xuất (không gọi LLM): ràng buộc → lọc → tìm lai / xếp hạng theo mục tiêu.
+
+        Trả về (ràng buộc, tài liệu, món bị hồ sơ loại mà câu hỏi nhắc tới). Danh sách rỗng = ngoài lĩnh vực.
+        """
         c = parse_query(question)
         if not c.in_domain and not self.svc.retriever.mentions_title(question):
             # Không có từ nào thuộc lĩnh vực và không nhắc tên món / bài nào: không truy xuất để tránh khớp ngẫu nhiên
-            return QAResult(reply=NO_INFO, found=False, constraints=c.describe())
+            return c, [], []
         if c.goal is None and p is not None and p.goal and p.goal.value != "maintain" and re.search(MY_GOAL, norm(question)):
             c.goal = p.goal.value  # "món nào hợp với mục tiêu của mình" → dùng mục tiêu trong hồ sơ
         allowed = self.allowed_ids(c, p)
@@ -158,11 +180,23 @@ class RagQA:
             hits = goal_hits(self.svc.retriever, self.svc.catalog, c.goal, "exercise", allowed, set())
         else:
             hits = self.svc.retriever.search(question, k=self.top_k, kind=c.kind, allowed_ids=allowed)
+        # Món người dùng hỏi đích danh nhưng hồ sơ đã loại: vẫn trả số liệu, kèm cảnh báo và gợi ý món khác
+        blocked = self.blocked_by_profile(question, p)
+        docs_by_id = {d.id: d for d in self.svc.retriever.docs}
+        extra = [Hit(d.id, "dish", d.name, docs_by_id[d.id].text, 1.0, 0.0, None)
+                 for d, _ in blocked if d.id in docs_by_id and d.id not in {h.id for h in hits}]
+        return c, extra + hits, blocked
+
+    def answer(self, question: str, p: UserProfile | None = None, t: NutritionTarget | None = None) -> QAResult:
+        c, hits, blocked = self.retrieve(question, p)
         if not hits:
             return QAResult(reply=NO_INFO, found=False, constraints=c.describe())
 
         docs = "\n".join(f"[{h.id}] {h.text}" for h in hits)
-        facts = (goal_facts(hits, self.svc.catalog, c.goal) if c.goal else []) + self.personal_facts(hits, p, t)
+        facts = [f"[{d.id}] {d.name}: KHÔNG hợp hồ sơ người dùng ({why}). Nếu được hỏi thì nêu số liệu, nhưng nói rõ "
+                 f"lý do và khuyên chọn món khác trong tài liệu." for d, why in blocked]
+        facts += (goal_facts(hits, self.svc.catalog, c.goal) if c.goal else []) + self.personal_facts(
+            [h for h in hits if h.id not in {d.id for d, _ in blocked}], p, t)
         system, user = self.svc.prompts.render(
             "rag_answer", question=question, documents=docs, profile=self._profile_text(p, t),
             facts="\n".join(facts) if facts else "(chưa có hồ sơ: không có số liệu cá nhân, đừng đoán)")
@@ -171,8 +205,9 @@ class RagQA:
         out = self.svc.llm.structured("rag_answer", system, user, RagAnswerOut, context=ctx, temperature=0.2)
         followups = clean_followups(out.followups)
         if not out.found:
-            return QAResult(reply=out.answer.strip() or NO_INFO, hits=hits, found=False, constraints=c.describe(),
-                            followups=followups)
+            # Câu "không có thông tin" dùng văn bản cố định của hệ thống: không để lọt số liệu chưa kiểm tra
+            return QAResult(reply=NO_INFO, hits=hits, found=False, constraints=c.describe(), followups=followups,
+                            facts=facts)
 
         # 1) nguồn trích dẫn phải nằm trong tài liệu vừa truy xuất
         hit_ids = {h.id for h in hits}
@@ -196,4 +231,4 @@ class RagQA:
         if not cited:
             cited = [h.id for h in hits[:3]]
         return QAResult(reply=re.sub(r"[ \t]+", " ", text).strip(), hits=hits, sources=cited, found=True,
-                        grounded=grounded, constraints=c.describe(), followups=followups)
+                        grounded=grounded, constraints=c.describe(), followups=followups, facts=facts)

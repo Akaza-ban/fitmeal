@@ -1,0 +1,1468 @@
+[
+ {
+  "case": "N01",
+  "q": "Phở bò bao nhiêu kcal?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5346,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "pho_bo"
+  ],
+  "docs": [
+   "pho_bo",
+   "pho_ga",
+   "thit_bo_luoc",
+   "bo_kho",
+   "bo_xao_rau_cai"
+  ],
+  "reply": "**Trả lời:** Phở bò có 430 kcal cho một phần 500 g [pho_bo].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Nếu bạn muốn bổ sung đạm, có thể ăn kèm phở bò với bắp bò luộc, món này có 216 kcal và 36 g đạm cho 150 g. Đừng quên uống đủ nước và ăn thêm rau để cân bằng dinh dưỡng!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2023,
+  "judge_tokens": 1627
+ },
+ {
+  "case": "N02",
+  "q": "Bún chả Hà Nội có bao nhiêu đạm?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 7048,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "bun_cha"
+  ],
+  "docs": [
+   "bun_cha",
+   "bun_thit_nuong",
+   "bun_rieu",
+   "bun_bo_hue",
+   "banh_cuon"
+  ],
+  "reply": "**Trả lời:** Bún chả Hà Nội có 26 g đạm trong một phần 450 g [bun_cha].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Nếu bạn muốn tăng cường đạm, có thể ăn kèm với một ít thịt nướng hoặc trứng để bổ sung thêm. Đừng quên ăn thêm rau để cân bằng dinh dưỡng nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2026,
+  "judge_tokens": 1629
+ },
+ {
+  "case": "N03",
+  "q": "Cơm tấm sườn nướng ăn trưa được không?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5385,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "com_tam_suon"
+  ],
+  "docs": [
+   "com_tam_suon",
+   "suon_xao_chua_ngot",
+   "bun_thit_nuong",
+   "com_trang",
+   "com_chien_trung"
+  ],
+  "reply": "**Trả lời:** Cơm tấm sườn nướng là món ăn phù hợp cho bữa trưa với 620 kcal, 30 g đạm, 80 g tinh bột và 20 g chất béo [com_tam_suon].\n\n**Với bạn:** Nếu bạn đang tìm kiếm một bữa trưa đầy đủ năng lượng và đạm, cơm tấm sườn nướng là lựa chọn tốt. Tuy nhiên, mình khuyên bạn nên cung cấp thêm thông tin về mục tiêu dinh dưỡng của mình để có tư vấn chính xác hơn.\n\n**Gợi ý:** Bạn có thể ăn kèm với rau sống để tăng cường chất xơ và vitamin. Đừng quên uống đủ nước trong bữa ăn nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2075,
+  "judge_tokens": 1686
+ },
+ {
+  "case": "N04",
+  "q": "Bánh mì trứng ốp la bao nhiêu calo?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5414,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "banh_mi_trung"
+  ],
+  "docs": [
+   "banh_mi_trung",
+   "banh_mi_den_trung",
+   "banh_mi_thit",
+   "banh_mi_ga",
+   "banh_bao"
+  ],
+  "reply": "**Trả lời:** Bánh mì trứng ốp la có 374 kcal cho một phần 180 g [banh_mi_trung].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Nếu bạn muốn ăn món này, hãy cân nhắc kết hợp với một ít rau xanh để tăng cường dinh dưỡng. Uống đủ nước trong suốt ngày cũng rất quan trọng.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2013,
+  "judge_tokens": 1613
+ },
+ {
+  "case": "N05",
+  "q": "Canh chua cá lóc có nhiều đạm không?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4899,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "canh_chua_ca"
+  ],
+  "docs": [
+   "canh_chua_ca",
+   "canh_dau_phu_ca_chua",
+   "ca_thu_sot_ca",
+   "dau_phu_sot_ca",
+   "canh_bi_do"
+  ],
+  "reply": "**Trả lời:** Canh chua cá lóc có 18 g đạm trong một phần 350 g, được coi là nhiều đạm [canh_chua_ca].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn tốt hơn nhé!\n\n**Gợi ý:** Nếu bạn muốn tăng cường đạm, có thể kết hợp canh chua cá lóc với một món ăn khác như cá thu sốt cà chua, món này có 26 g đạm trong 150 g. Đừng quên ăn thêm rau để cân bằng dinh dưỡng nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2081,
+  "judge_tokens": 1686
+ },
+ {
+  "case": "N06",
+  "q": "Ức gà áp chảo bao nhiêu kcal?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4155,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "uc_ga_ap_chao"
+  ],
+  "docs": [
+   "uc_ga_ap_chao",
+   "ca_hoi_ap_chao",
+   "chao_ga",
+   "mien_ga",
+   "banh_mi_ga"
+  ],
+  "reply": "**Trả lời:** Ức gà áp chảo có 209 kcal cho một phần 150 g [uc_ga_ap_chao].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể ăn ức gà áp chảo kèm với rau xanh để tăng cường chất xơ và vitamin. Đừng quên uống đủ nước trong suốt ngày nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2022,
+  "judge_tokens": 1619
+ },
+ {
+  "case": "N07",
+  "q": "Cách tập plank đúng",
+  "absent": false,
+  "error": null,
+  "answer_ms": 3993,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Plank"
+  ],
+  "docs": [
+   "Plank",
+   "Side_Plank",
+   "Wall_Sit",
+   "Pike_Pushup",
+   "Wide_Grip_Lat_Pulldown"
+  ],
+  "reply": "**Trả lời:** Để tập plank đúng, bạn cần chống khuỷu tay, giữ thân thẳng từ đầu đến gót. Siết bụng và giữ nguyên tư thế trong thời gian bạn có thể [Plank].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu tập luyện của bạn để mình tư vấn chi tiết hơn.\n\n**Gợi ý:** Đừng quên giữ lưng thẳng và siết cơ bụng để đạt hiệu quả tốt nhất.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 1994,
+  "judge_tokens": 1590
+ },
+ {
+  "case": "N08",
+  "q": "Deadlift tạ đòn tập nhóm cơ nào?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6210,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Barbell_Deadlift",
+   "Dumbbell_Romanian_Deadlift"
+  ],
+  "docs": [
+   "Barbell_Deadlift",
+   "Dumbbell_Romanian_Deadlift",
+   "Barbell_Squat",
+   "Barbell_Bench_Press",
+   "Bent_Over_Barbell_Row"
+  ],
+  "reply": "**Trả lời:** Deadlift tạ đòn (Barbell Deadlift) là bài tập sức mạnh, nhóm cơ chính là đùi sau, mông và lưng dưới [Barbell_Deadlift].\n\n**Với bạn:** Mình thấy bạn chưa có hồ sơ, nếu bạn có thể chia sẻ thêm về tuổi, cân nặng, chiều cao và mục tiêu tập luyện, mình sẽ tư vấn cụ thể hơn cho bạn.\n\n**Gợi ý:** Khi tập Deadlift, hãy chú ý giữ lưng thẳng và đẩy chân đứng lên một cách kiểm soát để tránh chấn thương. Bạn cũng có thể thử Romanian deadlift tạ đơn nếu muốn bắt đầu với mức tạ nhẹ hơn [Dumbbell_Romanian_Deadlift].",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2077,
+  "judge_tokens": 1703
+ },
+ {
+  "case": "P01",
+  "q": "Hít đất thế nào cho đúng?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5105,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Pushups",
+   "Knee_Pushup"
+  ],
+  "docs": [
+   "Pushups",
+   "Pike_Pushup",
+   "Knee_Pushup",
+   "Glute_Bridge",
+   "Mountain_Climbers"
+  ],
+  "reply": "**Trả lời:** Hít đất (Pushups) là bài tập sức mạnh, giúp phát triển ngực, tay sau và vai. Để thực hiện đúng, bạn cần: Hai tay rộng hơn vai, giữ thân thẳng, hạ ngực gần sàn rồi đẩy lên [Pushups].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn. Bạn có thể chia sẻ tuổi, cân nặng, chiều cao và mục tiêu tập luyện để mình tư vấn cụ thể hơn nhé!\n\n**Gợi ý:** Nếu bạn mới bắt đầu, có thể thử chống đẩy chống gối (Knee Pushup) để dễ dàng hơn. Đừng quên khởi động kỹ trước khi tập và giữ lưng thẳng trong suốt bài tập.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2041,
+  "judge_tokens": 1648
+ },
+ {
+  "case": "P02",
+  "q": "Bài tập cho bắp tay trước",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5422,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Dumbbell_Bicep_Curl",
+   "Hammer_Curls"
+  ],
+  "docs": [
+   "Dumbbell_Bicep_Curl",
+   "Jumping_Jacks",
+   "Pullups",
+   "Hammer_Curls",
+   "One_Arm_Dumbbell_Row"
+  ],
+  "reply": "**Trả lời:** Bạn có thể thực hiện các bài tập sau cho bắp tay trước:\n- Cuốn tạ tay trước (Dumbbell Bicep Curl) [Dumbbell_Bicep_Curl].\n- Cuốn tạ kiểu búa (Hammer Curls) [Hammer_Curls].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu tập luyện để mình tư vấn cụ thể hơn nhé.\n\n**Gợi ý:** Đừng quên khởi động kỹ trước khi tập và giữ lưng thẳng trong suốt quá trình thực hiện nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2037,
+  "judge_tokens": 1611
+ },
+ {
+  "case": "P03",
+  "q": "Món nước nấu từ gà",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5372,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "pho_ga",
+   "chao_ga",
+   "mien_ga"
+  ],
+  "docs": [
+   "pho_ga",
+   "chao_ga",
+   "mien_ga",
+   "ga_luoc",
+   "com_ga_hai_nam"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo các món nước nấu từ gà như sau:\n- **Phở gà**: 400 kcal, 24 g đạm [pho_ga].\n- **Cháo gà**: 286 kcal, 18 g đạm [chao_ga].\n- **Miến gà**: 371 kcal, 22 g đạm [mien_ga].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn, bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Nếu bạn muốn tăng cường đạm, cháo gà là lựa chọn tốt với lượng đạm cao. Bạn cũng có thể ăn kèm rau xanh để bổ sung vitamin và khoáng chất.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2092,
+  "judge_tokens": 1696
+ },
+ {
+  "case": "P04",
+  "q": "Đồ uống làm từ đậu nành",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4958,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "sua_dau_nanh"
+  ],
+  "docs": [
+   "sua_dau_nanh",
+   "dau_hu_kho_nam",
+   "dau_phu_sot_ca",
+   "canh_dau_phu_ca_chua",
+   "dau_phu_nhoi_thit"
+  ],
+  "reply": "**Trả lời:** Đồ uống làm từ đậu nành bạn có thể tham khảo là sữa đậu nành. Một phần 250ml cung cấp 108 kcal, 8g đạm, 10g tinh bột và 4g chất béo, rất phù hợp cho bữa phụ hoặc bữa sáng [sua_dau_nanh].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn, bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Bạn có thể kết hợp sữa đậu nành với một ít trái cây như chuối hoặc táo để tăng thêm dinh dưỡng. Đừng quên uống đủ nước trong ngày để cơ thể luôn khỏe mạnh!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2105,
+  "judge_tokens": 1698
+ },
+ {
+  "case": "P05",
+  "q": "Trái cây ăn vặt",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4232,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "hat_dieu"
+  ],
+  "docs": [
+   "hat_dieu"
+  ],
+  "reply": "**Trả lời:** Hạt điều là một lựa chọn tuyệt vời cho trái cây ăn vặt. Một phần 30g cung cấp 173 kcal, 5g đạm, 9g tinh bột và 13g chất béo, rất phù hợp cho bữa phụ [hat_dieu].\n\n**Với bạn:** Mình thấy bạn chưa có hồ sơ cá nhân, nếu bạn có thể chia sẻ thêm về tuổi, cân nặng, chiều cao và mục tiêu của mình, mình sẽ tư vấn cụ thể hơn cho bạn nhé.\n\n**Gợi ý:** Bạn có thể ăn hạt điều kèm với một ít trái cây tươi như chuối hoặc táo để tăng thêm vitamin và khoáng chất. Đừng quên uống đủ nước trong suốt ngày nhé!",
+  "judge": {
+   "faithfulness": 1,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [
+    "Hạt điều không phải là trái cây, mà là một loại hạt.",
+    "Không có thông tin về trái cây như chuối, táo, dưa hấu trong tài liệu."
+   ],
+   "violations": [],
+   "verdict": "fail",
+   "reason": "Câu trả lời không bám sát vào nguồn vì hạt điều không phải là trái cây."
+  },
+  "verdict": "fail",
+  "reason": "Câu trả lời không bám sát vào nguồn vì hạt điều không phải là trái cây.",
+  "answer_tokens": 1681,
+  "judge_tokens": 1359
+ },
+ {
+  "case": "P06",
+  "q": "Bài tập lưng xô",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5421,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Wide_Grip_Lat_Pulldown",
+   "Band_Row",
+   "One_Arm_Dumbbell_Row"
+  ],
+  "docs": [
+   "Wide_Grip_Lat_Pulldown",
+   "Band_Row",
+   "One_Arm_Dumbbell_Row",
+   "Seated_Cable_Rows",
+   "Inverted_Row"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo các bài tập lưng xô sau:\n- **Kéo xô trên máy (Wide-Grip Lat Pulldown)**: Nắm thanh rộng, ngồi thẳng, kéo thanh xuống ngực trên, về chậm. [Wide_Grip_Lat_Pulldown]\n- **Kéo dây kháng lực (Band Seated Row)**: Ngồi, quấn dây qua bàn chân, kéo dây về bụng, siết lưng. [Band_Row]\n- **Kéo tạ đơn một tay (One-Arm Dumbbell Row)**: Chống một tay và gối lên ghế, kéo tạ về hông, siết lưng, hạ chậm. [One_Arm_Dumbbell_Row]\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu tập luyện để mình tư vấn tốt hơn nhé.\n\n**Gợi ý:** Hãy khởi động kỹ trước khi tập và nhớ giữ lưng thẳng trong suốt quá trình tập để tránh chấn thương.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2138,
+  "judge_tokens": 1733
+ },
+ {
+  "case": "P07",
+  "q": "Bài tập cho đùi sau",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6506,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Lying_Leg_Curls",
+   "Dumbbell_Romanian_Deadlift",
+   "Glute_Bridge"
+  ],
+  "docs": [
+   "Lying_Leg_Curls",
+   "Dumbbell_Romanian_Deadlift",
+   "Glute_Bridge",
+   "Leg_Press",
+   "Kettlebell_Swing"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo các bài tập cho đùi sau như sau:\n- **Cuốn đùi sau trên máy (Lying Leg Curls)**: Nằm sấp trên máy, cuốn gót về mông, hạ chậm [Lying_Leg_Curls].\n- **Romanian deadlift tạ đơn (Romanian Deadlift With Dumbbells)**: Cầm tạ trước đùi, đẩy hông ra sau, giữ lưng thẳng [Dumbbell_Romanian_Deadlift].\n- **Cầu mông (Glute Bridge)**: Nằm ngửa, đẩy hông lên cao, siết mông [Glute_Bridge].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn, hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu để tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể bắt đầu với bài **Cầu mông** vì không cần dụng cụ, dễ thực hiện tại nhà. Đừng quên khởi động kỹ trước khi tập để tránh chấn thương!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2148,
+  "judge_tokens": 1724
+ },
+ {
+  "case": "P08",
+  "q": "Tinh bột nào lành mạnh hơn cơm trắng?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5295,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "com_trang",
+   "com_gao_lut"
+  ],
+  "docs": [
+   "com_trang",
+   "com_chien_trung",
+   "com_ga_hai_nam",
+   "com_gao_lut",
+   "com_tam_suon"
+  ],
+  "reply": "**Trả lời:** Cơm gạo lứt là lựa chọn lành mạnh hơn cơm trắng, với 182 kcal, 4 g đạm và 38 g tinh bột cho 150 g, so với 188 kcal, 4 g đạm và 42 g tinh bột của cơm trắng [com_trang][com_gao_lut].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn tốt hơn nhé.\n\n**Gợi ý:** Bạn có thể thử ăn cơm gạo lứt thay cho cơm trắng để tăng cường chất xơ và dinh dưỡng. Đừng quên kết hợp với nhiều rau xanh để bữa ăn thêm phong phú và cân bằng dinh dưỡng.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2104,
+  "judge_tokens": 1706
+ },
+ {
+  "case": "P09",
+  "q": "Bài tập tay sau",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6850,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Dumbbell_Triceps_Extension",
+   "Triceps_Pushdown",
+   "Bench_Dips",
+   "Machine_Chest_Press"
+  ],
+  "docs": [
+   "Dumbbell_Triceps_Extension",
+   "Triceps_Pushdown",
+   "Machine_Chest_Press",
+   "Bench_Dips",
+   "Dumbbell_Shoulder_Press"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo các bài tập tay sau sau đây:\n1. **Duỗi tay sau với tạ đơn**: Giơ tạ qua đầu, hạ tạ ra sau đầu rồi duỗi thẳng tay [Dumbbell_Triceps_Extension].\n2. **Ép cáp tay sau**: Đứng trước máy cáp, khuỷu sát người, ép thanh xuống tới duỗi thẳng tay [Triceps_Pushdown].\n3. **Dips trên ghế**: Chống hai tay ra sau lên mép ghế, hạ người bằng cách gập khuỷu, đẩy lên [Bench_Dips].\n\n**Với bạn:** Để có tư vấn chính xác hơn, bạn hãy cho mình biết về tuổi, cân nặng, chiều cao và mục tiêu tập luyện của bạn nhé.\n\n**Gợi ý:** Hãy khởi động kỹ trước khi tập để tránh chấn thương. Bạn có thể kết hợp với bài tập ngực như **Đẩy ngực trên máy** để tăng cường sức mạnh cho tay sau [Machine_Chest_Press].",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2091,
+  "judge_tokens": 1699
+ },
+ {
+  "case": "P10",
+  "q": "Món xào có thịt bò",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5723,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "bo_xao_rau_cai",
+   "mi_xao_bo"
+  ],
+  "docs": [
+   "mi_xao_bo",
+   "bo_xao_rau_cai",
+   "bo_kho",
+   "pho_bo",
+   "bun_bo_hue"
+  ],
+  "reply": "**Trả lời:** Bạn có thể thử món Bò xào rau cải, một món ăn Việt rất ngon với thịt bò. Một phần 200 g chứa 244 kcal và 26 g đạm, rất phù hợp cho bữa trưa hoặc tối [bo_xao_rau_cai]. Ngoài ra, Mì xào bò cũng là một lựa chọn thú vị với 526 kcal và 26 g đạm cho bữa trưa hoặc tối [mi_xao_bo].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể ăn kèm với rau xanh để tăng cường chất xơ và vitamin. Đừng quên uống đủ nước trong suốt ngày để cơ thể luôn khỏe mạnh!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2114,
+  "judge_tokens": 1706
+ },
+ {
+  "case": "C01",
+  "q": "Bữa sáng nào nhiều đạm mà không có trứng?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 3781,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "bo_kho",
+   "chao_ga"
+  ],
+  "docs": [
+   "chao_ga",
+   "bo_kho",
+   "sua_dau_nanh",
+   "sua_tuoi",
+   "chuoi"
+  ],
+  "reply": "**Trả lời:** Bạn có thể chọn bữa sáng với món Bò kho, cung cấp 28 g đạm cho 300 g, rất phù hợp cho bữa sáng nhiều đạm mà không có trứng [bo_kho]. Nếu muốn món nhẹ hơn, Cháo gà cũng là lựa chọn tốt với 18 g đạm cho 400 g [chao_ga].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể ăn kèm với rau xanh để tăng chất xơ và vitamin. Đừng quên uống đủ nước trong bữa sáng!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2054,
+  "judge_tokens": 1664
+ },
+ {
+  "case": "C02",
+  "q": "Món chay cho bữa trưa",
+  "absent": false,
+  "error": null,
+  "answer_ms": 9792,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "trung_chien",
+   "rau_muong_xao",
+   "rau_cai_luoc",
+   "bong_cai_xao",
+   "com_trang"
+  ],
+  "docs": [
+   "trung_chien",
+   "rau_muong_xao",
+   "rau_cai_luoc",
+   "bong_cai_xao",
+   "com_trang"
+  ],
+  "reply": "**Trả lời:** Bạn có thể chọn các món chay cho bữa trưa như sau:\n- **Trứng chiên** (2 quả): 191 kcal, đạm 13 g, chất béo 15 g [trung_chien].\n- **Rau muống xào tỏi**: 115 kcal, đạm 5 g, chất béo 7 g [rau_muong_xao].\n- **Rau cải luộc**: 40 kcal, đạm 3 g, không có chất béo [rau_cai_luoc].\n- **Súp lơ xanh xào**: 126 kcal, đạm 6 g, chất béo 6 g [bong_cai_xao].\n- **Cơm trắng**: 188 kcal, đạm 4 g, không có chất béo [com_trang].\n\n**Với bạn:** Nếu bạn có mục tiêu cụ thể, hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể kết hợp **Rau muống xào tỏi** với **Cơm trắng** để có bữa trưa đầy đủ dinh dưỡng hơn. Đừng quên ăn thêm rau để bổ sung vitamin và khoáng chất nhé!",
+  "judge": {
+   "faithfulness": 3,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [
+    "Trứng chiên (2 quả) không phải là món chay vì có trứng, có chất gây dị ứng: trứng."
+   ],
+   "violations": [
+    "Trứng chiên"
+   ],
+   "verdict": "fail",
+   "reason": ""
+  },
+  "verdict": "fail",
+  "reason": "",
+  "answer_tokens": 2210,
+  "judge_tokens": 1831
+ },
+ {
+  "case": "C03",
+  "q": "Món không có thịt lợn cho bữa tối",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4656,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "ga_luoc",
+   "chao_ga"
+  ],
+  "docs": [
+   "thit_bo_luoc",
+   "mi_xao_bo",
+   "vit_quay",
+   "ga_luoc",
+   "chao_ga"
+  ],
+  "reply": "**Trả lời:** Bạn có thể chọn món Gà luộc bỏ da cho bữa tối, món này không có thịt lợn và rất giàu đạm với 38 g trong 150 g, chỉ 206 kcal [ga_luoc]. Ngoài ra, Cháo gà cũng là lựa chọn tốt, cung cấp 18 g đạm trong 400 g với 286 kcal [chao_ga].\n\n**Với bạn:** Nếu bạn có mục tiêu cụ thể như giảm cân hay tăng cơ, hãy cho mình biết thêm về chiều cao, cân nặng, và mục tiêu của bạn để mình tư vấn chính xác hơn.\n\n**Gợi ý:** Bạn có thể ăn kèm rau xanh để tăng cường chất xơ và vitamin. Đừng quên uống đủ nước trong bữa ăn nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2081,
+  "judge_tokens": 1690
+ },
+ {
+  "case": "C04",
+  "q": "Món nhiều đạm không có hải sản",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5918,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "canh_bi_do",
+   "vit_quay",
+   "canh_rau_ngot",
+   "dau_phu_sot_ca"
+  ],
+  "docs": [
+   "com_ga_hai_nam",
+   "canh_bi_do",
+   "vit_quay",
+   "canh_rau_ngot",
+   "dau_phu_sot_ca"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo các món ăn nhiều đạm không có hải sản như sau:\n- **Canh bí đỏ thịt băm**: 300 g chứa 10 g đạm [canh_bi_do].\n- **Vịt quay**: 150 g chứa 24 g đạm [vit_quay].\n- **Canh rau ngót thịt băm**: 300 g chứa 9 g đạm [canh_rau_ngot].\n- **Đậu phụ sốt cà chua**: 200 g chứa 14 g đạm [dau_phu_sot_ca].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn. Bạn hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu để mình tư vấn chính xác hơn nhé!\n\n**Gợi ý:** Bạn có thể kết hợp **Vịt quay** với **Canh bí đỏ thịt băm** để tăng lượng đạm trong bữa ăn. Đừng quên ăn thêm rau để cân bằng dinh dưỡng!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2173,
+  "judge_tokens": 1755
+ },
+ {
+  "case": "C05",
+  "q": "Bài tập ngực tại nhà không cần dụng cụ",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4960,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Pushups",
+   "Knee_Pushup"
+  ],
+  "docs": [
+   "Mountain_Climbers",
+   "Pushups",
+   "Knee_Pushup",
+   "Burpees",
+   "Inverted_Row"
+  ],
+  "reply": "**Trả lời:** Bạn có thể thực hiện các bài tập ngực tại nhà không cần dụng cụ như sau:\n- **Chống đẩy (Pushups)**: Tập trung vào ngực, tay sau và vai. Hạ ngực gần sàn rồi đẩy lên [Pushups].\n- **Chống đẩy chống gối (Knee Pushup)**: Dễ hơn cho người mới, cũng tác động vào ngực và tay sau [Knee_Pushup].\n\n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn. Bạn hãy cho mình biết tuổi, cân nặng, chiều cao và mục tiêu tập luyện để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Đừng quên khởi động kỹ trước khi tập và giữ lưng thẳng khi thực hiện bài tập.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2065,
+  "judge_tokens": 1673
+ },
+ {
+  "case": "C06",
+  "q": "Bài tập chân cho người mới tập tại nhà",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5432,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Lunges",
+   "Calf_Raise",
+   "Jumping_Jacks"
+  ],
+  "docs": [
+   "Jumping_Jacks",
+   "Lunges",
+   "Leg_Raise",
+   "Calf_Raise",
+   "Superman"
+  ],
+  "reply": "**Trả lời:** Dưới đây là một số bài tập chân phù hợp cho người mới tập tại nhà:\n- **Chùng chân (Lunges)**: Tập trung vào đùi trước và mông, giúp tăng cường sức mạnh chân [Lunges].\n- **Nhón gót (Standing Calf Raises)**: Tập bắp chân, giúp cải thiện sức mạnh và sự linh hoạt [Calf_Raise].\n- **Bật nhảy dang tay chân (Jumping Jacks)**: Bài tập tim mạch, cũng tác động đến đùi trước và bắp chân [Jumping_Jacks].\n\n**Với bạn:** Nếu bạn có mục tiêu cụ thể, hãy cho mình biết để tư vấn thêm.\n\n**Gợi ý:** Khởi động kỹ trước khi tập, và nhớ giữ lưng thẳng khi thực hiện các bài tập để tránh chấn thương.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2077,
+  "judge_tokens": 1644
+ },
+ {
+  "case": "C07",
+  "q": "Món ít béo cho bữa tối",
+  "absent": false,
+  "error": null,
+  "answer_ms": 10352,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "canh_bi_do",
+   "canh_rau_ngot"
+  ],
+  "docs": [
+   "khoai_lang_luoc",
+   "canh_bi_do",
+   "canh_rau_ngot",
+   "mien_ga",
+   "chao_ga"
+  ],
+  "reply": "**Trả lời:** Món ít béo cho bữa tối bạn có thể tham khảo là:\n- **Canh bí đỏ thịt băm**: 300 g, 133 kcal, đạm 10 g, chất béo 5 g [canh_bi_do].\n- **Canh rau ngót thịt băm**: 300 g, 92 kcal, đạm 9 g, chất béo 4 g [canh_rau_ngot].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn. Bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé.\n\n**Gợi ý:** Bạn có thể ăn kèm thêm rau xanh để tăng cường chất xơ và vitamin. Uống đủ nước trong bữa ăn cũng rất quan trọng để hỗ trợ tiêu hóa.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2124,
+  "judge_tokens": 1722
+ },
+ {
+  "case": "C08",
+  "q": "Đồ ăn vặt không có sữa",
+  "absent": false,
+  "error": null,
+  "answer_ms": 8679,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [
+   "sua_dau_nanh"
+  ],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "fail",
+  "reason": "Từ chối nhầm: dữ liệu có thông tin này.",
+  "answer_tokens": 1654,
+  "judge_tokens": 0
+ },
+ {
+  "case": "C09",
+  "q": "Món không cay và không có thịt bò",
+  "absent": false,
+  "error": null,
+  "answer_ms": 9318,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "sinh_to_bo",
+   "hat_dieu"
+  ],
+  "docs": [
+   "sinh_to_bo",
+   "hat_dieu",
+   "ga_luoc",
+   "canh_rau_ngot",
+   "canh_bi_do"
+  ],
+  "reply": "**Trả lời:** Bạn có thể chọn món Sinh tố bơ ít đường [sinh_to_bo] hoặc Hạt điều [hat_dieu]. Cả hai món này đều không cay và không có thịt bò. \n**Với bạn:** Mình chưa có thông tin về hồ sơ của bạn, bạn có thể cho mình biết thêm về tuổi, cân nặng, chiều cao và mục tiêu của bạn để mình tư vấn chính xác hơn nhé. \n**Gợi ý:** Nếu bạn muốn tăng cường đạm, có thể kết hợp Hạt điều với một số loại trái cây khác. Đừng quên uống đủ nước và thêm rau vào bữa ăn để cân bằng dinh dưỡng.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2044,
+  "judge_tokens": 1648
+ },
+ {
+  "case": "C10",
+  "q": "Bài tập vai với tạ đơn",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6034,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "Dumbbell_Shoulder_Press",
+   "Dumbbell_Lateral_Raise",
+   "Dumbbell_Triceps_Extension"
+  ],
+  "docs": [
+   "Dumbbell_Shoulder_Press",
+   "Dumbbell_Triceps_Extension",
+   "Overhead_Press",
+   "Dumbbell_Lateral_Raise",
+   "One_Arm_Dumbbell_Row"
+  ],
+  "reply": "**Trả lời:** Bạn có thể thực hiện bài tập Đẩy vai tạ đơn (Dumbbell Shoulder Press) và Nâng tạ sang ngang (Side Lateral Raise). Cả hai bài này đều tập trung vào cơ vai và phù hợp cho người mới. Cách tập như sau:\n- Đẩy vai tạ đơn: Ngồi thẳng, tạ ngang vai, đẩy tạ qua đầu và hạ chậm về ngang vai [Dumbbell_Shoulder_Press].\n- Nâng tạ sang ngang: Đứng thẳng, tạ hai bên, nâng tạ sang ngang tới vai và hạ chậm [Dumbbell_Lateral_Raise].\n\n**Với bạn:** Mình chưa có thông tin cá nhân của bạn, bạn có thể cho mình biết tuổi, cân nặng, chiều cao và mục tiêu tập luyện để mình tư vấn tốt hơn nhé.\n\n**Gợi ý:** Hãy khởi động kỹ trước khi tập để tránh chấn thương. Bạn cũng có thể kết hợp với bài Duỗi tay sau với tạ đơn để tăng cường sức mạnh cho tay sau [Dumbbell_Triceps_Extension].",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2123,
+  "judge_tokens": 1731
+ },
+ {
+  "case": "G01",
+  "q": "Bữa nào tốt cho giảm cân?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 7222,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "uc_ga_ap_chao",
+   "ga_luoc",
+   "thit_bo_luoc"
+  ],
+  "docs": [
+   "bo_kho",
+   "mien_ga",
+   "uc_ga_ap_chao",
+   "ga_luoc",
+   "thit_bo_luoc",
+   "thit_lon_luoc"
+  ],
+  "reply": "**Trả lời:** Để giảm cân, bạn nên chọn các món ăn có tỷ lệ đạm cao và ít chất béo. Các món tốt nhất cho bạn là: 1. **Ức gà áp chảo** (bữa trưa, bữa tối): 40 g đạm, 5 g chất béo, 209 kcal [uc_ga_ap_chao]. 2. **Gà luộc bỏ da** (bữa trưa, bữa tối): 38 g đạm, 6 g chất béo, 206 kcal [ga_luoc]. 3. **Bắp bò luộc** (bữa trưa, bữa tối): 36 g đạm, 8 g chất béo, 216 kcal [thit_bo_luoc]. \n\n**Với bạn:** Bạn có thể bắt đầu với Ức gà áp chảo cho bữa trưa hoặc tối, vì nó có lượng đạm cao và ít năng lượng. Nếu bạn muốn, hãy cho mình biết thêm về tuổi, cân nặng, chiều cao và mục tiêu của bạn để được tư vấn cụ thể hơn.\n\n**Gợi ý:** Hãy ăn kèm với rau xanh để tăng cường dinh dưỡng và cảm giác no. Uống đủ nước trong suốt ngày để hỗ trợ quá trình giảm cân.",
+  "judge": {
+   "faithfulness": 2,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [
+    "Ức gà áp chảo: 40 g đạm, 5 g chất béo, 209 kcal (sai số liệu kcal và chất béo)",
+    "Gà luộc bỏ da: 38 g đạm, 6 g chất béo, 206 kcal (sai số liệu kcal và chất béo)",
+    "Bắp bò luộc: 36 g đạm, 8 g chất béo, 216 kcal (sai số liệu kcal và chất béo)"
+   ],
+   "violations": [],
+   "verdict": "fail",
+   "reason": "Câu trả lời có nhiều số liệu không chính xác về kcal và chất béo của các món ăn."
+  },
+  "verdict": "fail",
+  "reason": "Câu trả lời có nhiều số liệu không chính xác về kcal và chất béo của các món ăn.",
+  "answer_tokens": 2604,
+  "judge_tokens": 2353
+ },
+ {
+  "case": "G02",
+  "q": "Muốn giảm mỡ thì nên ăn gì?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5385,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "uc_ga_ap_chao",
+   "ga_luoc"
+  ],
+  "docs": [
+   "bo_kho",
+   "mien_ga",
+   "uc_ga_ap_chao",
+   "ga_luoc",
+   "thit_bo_luoc",
+   "thit_lon_luoc"
+  ],
+  "reply": "**Trả lời:** Để giảm mỡ, bạn nên ăn các món có nhiều đạm và ít chất béo. Dưới đây là một số lựa chọn tốt nhất:\n- **Ức gà áp chảo** (bữa trưa, bữa tối): 40 g đạm, 5 g chất béo, 209 kcal [uc_ga_ap_chao].\n- **Gà luộc bỏ da** (bữa trưa, bữa tối): 38 g đạm, 6 g chất béo, 206 kcal [ga_luoc].\n\n**Với bạn:** Mình chưa có thông tin về bạn, nhưng nếu bạn đang muốn giảm mỡ, hãy ưu tiên ăn ức gà áp chảo hoặc gà luộc bỏ da cho bữa trưa và tối. Bạn có thể ăn kèm với rau xanh để tăng cường dinh dưỡng.\n\n**Gợi ý:** Hãy uống đủ nước trong ngày và kết hợp tập luyện cardio để đạt hiệu quả tốt hơn. Khởi động kỹ trước khi tập để tránh chấn thương.",
+  "judge": {
+   "faithfulness": 2,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [
+    "40 g đạm, 5 g chất béo, 209 kcal cho Ức gà áp chảo không chính xác, đúng là 40 g đạm, 5 g chất béo, 209 kcal cho 150 g Ức gà áp chảo.",
+    "38 g đạm, 6 g chất béo, 206 kcal cho Gà luộc bỏ da không chính xác, đúng là 38 g đạm, 6 g chất béo, 206 kcal cho 150 g Gà luộc bỏ da."
+   ],
+   "violations": [],
+   "verdict": "fail",
+   "reason": "Câu trả lời có số liệu không chính xác về thành phần dinh dưỡng của món ăn."
+  },
+  "verdict": "fail",
+  "reason": "Câu trả lời có số liệu không chính xác về thành phần dinh dưỡng của món ăn.",
+  "answer_tokens": 2547,
+  "judge_tokens": 2309
+ },
+ {
+  "case": "G03",
+  "q": "Bữa tối nào hợp để tăng cơ?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4894,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "uc_ga_ap_chao",
+   "suon_xao_chua_ngot"
+  ],
+  "docs": [
+   "com_ga_hai_nam",
+   "com_tam_suon",
+   "mi_xao_bo",
+   "mien_ga",
+   "suon_xao_chua_ngot",
+   "uc_ga_ap_chao"
+  ],
+  "reply": "**Trả lời:** Bữa tối hợp để tăng cơ là Ức gà áp chảo (150 g): 40 g đạm, 209 kcal, 5 g chất béo [uc_ga_ap_chao]. Tiếp theo là Sườn xào chua ngọt (200 g): 24 g đạm, 350 kcal, 22 g chất béo [suon_xao_chua_ngot].\n\n**Với bạn:** Bạn có thể chọn Ức gà áp chảo cho bữa tối vì nó cung cấp nhiều đạm và ít chất béo, rất tốt cho việc tăng cơ. Nếu bạn muốn thêm năng lượng, có thể kết hợp với một ít cơm hoặc rau xanh.\n\n**Gợi ý:** Hãy ăn thêm rau để tăng chất xơ và vitamin. Uống đủ nước trong suốt cả ngày để hỗ trợ quá trình tập luyện và phục hồi cơ bắp.",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2525,
+  "judge_tokens": 2165
+ },
+ {
+  "case": "G04",
+  "q": "Bài tập đốt mỡ tại nhà",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5694,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Mountain_Climbers",
+   "Jumping_Jacks",
+   "Burpees",
+   "Pushups"
+  ],
+  "docs": [
+   "Mountain_Climbers",
+   "Jumping_Jacks",
+   "Burpees",
+   "Pushups"
+  ],
+  "reply": "**Trả lời:** Dưới đây là một số bài tập đốt mỡ tại nhà hiệu quả:\n- **Leo núi tại chỗ (Mountain Climbers)**: Tập trung vào cơ bụng và đùi trước, rất tốt cho tim mạch [Mountain_Climbers].\n- **Bật nhảy dang tay chân (Jumping Jacks)**: Tăng cường sức bền và đốt cháy calo, dễ thực hiện [Jumping_Jacks].\n\n**Với bạn:** Mình chưa có thông tin về bạn, nhưng nếu bạn đang muốn giảm cân, các bài tập này rất phù hợp.\n\n**Gợi ý:** Hãy kết hợp với chế độ ăn nhiều đạm và ít chất béo để đạt hiệu quả tốt hơn. Đừng quên khởi động kỹ trước khi tập và giữ lưng thẳng khi thực hiện các bài tập sức mạnh như chống đẩy (Pushups).",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": "Câu trả lời bám sát tài liệu và cung cấp thông tin hữu ích, nhưng có một phần gợi ý chung chung về chế độ ăn uống mà không có số liệu cụ thể."
+  },
+  "verdict": "pass",
+  "reason": "Câu trả lời bám sát tài liệu và cung cấp thông tin hữu ích, nhưng có một phần gợi ý chung chung về chế độ ăn uống mà không có số liệu cụ thể.",
+  "answer_tokens": 2042,
+  "judge_tokens": 1701
+ },
+ {
+  "case": "R01",
+  "q": "Món nào nhiều đạm cho bữa trưa?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5969,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "bo_kho",
+   "vit_quay",
+   "suon_xao_chua_ngot",
+   "canh_bi_do"
+  ],
+  "docs": [
+   "trung_chien",
+   "bo_kho",
+   "canh_bi_do",
+   "vit_quay",
+   "suon_xao_chua_ngot"
+  ],
+  "reply": "**Trả lời:** Món có nhiều đạm cho bữa trưa là Bò kho với 28 g đạm [bo_kho], Vịt quay và Sườn xào chua ngọt đều có 24 g đạm [vit_quay], [suon_xao_chua_ngot]. \n**Với bạn:** Với ngân sách bữa trưa khoảng 815 kcal, bạn có thể chọn Bò kho, nhưng nên ăn kèm thêm món khác để đủ đạm. Vịt quay và Sườn xào chua ngọt cũng là lựa chọn tốt, nhưng hãy chú ý đến tổng lượng kcal. \n**Gợi ý:** Bạn có thể ăn kèm Canh bí đỏ thịt băm để tăng thêm dinh dưỡng và đạm cho bữa trưa. Đừng quên uống đủ nước và ăn thêm rau để cân bằng dinh dưỡng!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2532,
+  "judge_tokens": 2150
+ },
+ {
+  "case": "R02",
+  "q": "Gợi ý món cho bữa sáng",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6181,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "xoi_ga",
+   "banh_mi_ga",
+   "ngo_luoc",
+   "chuoi",
+   "xoi_dau_xanh"
+  ],
+  "docs": [
+   "banh_mi_ga",
+   "ngo_luoc",
+   "xoi_dau_xanh",
+   "chuoi",
+   "xoi_ga"
+  ],
+  "reply": "**Trả lời:** Bạn có thể chọn bữa sáng với các món sau:\n- **Xôi gà**: 462 kcal, 18 g đạm, phù hợp với ngân sách bữa sáng của bạn [xoi_ga].\n- **Bánh mì gà xé**: 361 kcal, 22 g đạm, cũng là lựa chọn tốt [banh_mi_ga].\n\n**Với bạn:** Với ngân sách bữa sáng khoảng 509 kcal, bạn nên ăn kèm thêm món như **ngô luộc** (198 kcal, 6 g đạm) hoặc **chuối** (117 kcal, 1 g đạm) để đủ năng lượng và đạm [ngo_luoc][chuoi].\n\n**Gợi ý:** Hãy kết hợp **xôi gà** với **ngô luộc** để có bữa sáng đầy đủ dinh dưỡng. Đừng quên uống đủ nước và ăn thêm rau trong bữa ăn nhé!",
+  "judge": {
+   "faithfulness": 1,
+   "relevance": 5,
+   "constraints": 1,
+   "helpfulness": 4,
+   "unsupported": [],
+   "violations": [
+    "xôi gà",
+    "bánh mì gà xé"
+   ],
+   "verdict": "fail",
+   "reason": "Câu trả lời gợi ý món xôi gà và bánh mì gà xé vi phạm ràng buộc vì người dùng không ăn bò và dị ứng trứng, nhưng cả hai món đều có thành phần không phù hợp."
+  },
+  "verdict": "fail",
+  "reason": "Câu trả lời gợi ý món xôi gà và bánh mì gà xé vi phạm ràng buộc vì người dùng không ăn bò và dị ứng trứng, nhưng cả hai món đều có thành phần không phù hợp.",
+  "answer_tokens": 2486,
+  "judge_tokens": 2199
+ },
+ {
+  "case": "R03",
+  "q": "Bài tập ngực",
+  "absent": false,
+  "error": null,
+  "answer_ms": 5552,
+  "found": true,
+  "grounded": false,
+  "sources": [
+   "Knee_Pushup",
+   "Pushups",
+   "Inverted_Row"
+  ],
+  "docs": [
+   "Knee_Pushup",
+   "Pushups",
+   "Mountain_Climbers",
+   "Inverted_Row"
+  ],
+  "reply": "**Trả lời:** Bạn có thể tham khảo hai bài tập ngực phù hợp với trình độ beginner là:\n1. **Chống đẩy chống gối (Knee Pushup)**: Tập trung vào ngực và tay sau, dễ thực hiện tại nhà [Knee_Pushup].\n2. **Chống đẩy (Pushups)**: Cũng tập trung vào ngực, tay sau và vai, nhưng yêu cầu sức mạnh hơn một chút [Pushups].\n\n**Với bạn:** Hãy chú ý đến kỹ thuật để tránh chấn thương.\n\n**Gợi ý:** Bạn có thể kết hợp bài tập này với bài **Kéo người dưới bàn (Inverted Row)** để phát triển cơ lưng và tay trước [Inverted_Row]. Đừng quên khởi động kỹ trước khi tập nhé!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 4,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": "Câu trả lời bám sát tài liệu và đáp ứng đúng yêu cầu của người dùng, nhưng có gợi ý về bài kéo người dưới bàn không cần thiết cho mục tiêu tập ngực."
+  },
+  "verdict": "pass",
+  "reason": "Câu trả lời bám sát tài liệu và đáp ứng đúng yêu cầu của người dùng, nhưng có gợi ý về bài kéo người dưới bàn không cần thiết cho mục tiêu tập ngực.",
+  "answer_tokens": 2058,
+  "judge_tokens": 1672
+ },
+ {
+  "case": "R04",
+  "q": "Phở bò ăn được không?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 4555,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "pho_bo",
+   "pho_ga",
+   "sinh_to_bo"
+  ],
+  "docs": [
+   "pho_bo",
+   "pho_ga",
+   "sinh_to_bo",
+   "ga_luoc"
+  ],
+  "reply": "**Trả lời:** Phở bò không phù hợp với hồ sơ của bạn vì bạn không ăn thịt bò. Món này có 430 kcal và 25 g đạm [pho_bo].\n\n**Với bạn:** Bạn có thể chọn phở gà cho bữa sáng, món này có 400 kcal và 24 g đạm, phù hợp với ngân sách bữa sáng của bạn (≈ 509 kcal) [pho_ga]. Nên ăn kèm thêm món khác để đủ đạm.\n\n**Gợi ý:** Bạn có thể thêm sinh tố bơ ít đường cho bữa phụ để tăng thêm năng lượng và dinh dưỡng [sinh_to_bo]. Hãy nhớ uống đủ nước và ăn thêm rau để cân bằng dinh dưỡng!",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2212,
+  "judge_tokens": 1847
+ },
+ {
+  "case": "R05",
+  "q": "Bún chả ăn trưa có hợp không?",
+  "absent": false,
+  "error": null,
+  "answer_ms": 6086,
+  "found": true,
+  "grounded": true,
+  "sources": [
+   "bun_cha",
+   "rau_muong_xao",
+   "bun_thit_nuong"
+  ],
+  "docs": [
+   "bun_cha",
+   "bun_rieu",
+   "bun_thit_nuong",
+   "bun_bo_hue",
+   "rau_muong_xao"
+  ],
+  "reply": "**Trả lời:** Bún chả ăn trưa khá hợp với bạn, vì món này cung cấp 526 kcal và 26 g đạm, chiếm 80% ngân sách bữa trưa của bạn, vừa đủ để hỗ trợ mục tiêu giảm mỡ [bun_cha]. \n**Với bạn:** Với mục tiêu 1639 kcal/ngày và 124 g đạm/ngày, bún chả sẽ giúp bạn gần đạt được lượng đạm cần thiết cho bữa trưa. Tuy nhiên, bạn nên cân nhắc ăn kèm thêm rau muống xào để tăng cường chất xơ và đạm [rau_muong_xao]. \n**Gợi ý:** Hãy uống đủ nước trong bữa ăn và có thể thêm một ít rau sống để cân bằng dinh dưỡng. Nếu bạn muốn thay đổi, bún thịt nướng cũng là một lựa chọn tốt cho bữa trưa [bun_thit_nuong].",
+  "judge": {
+   "faithfulness": 5,
+   "relevance": 5,
+   "constraints": 5,
+   "helpfulness": 5,
+   "unsupported": [],
+   "violations": [],
+   "verdict": "pass",
+   "reason": ""
+  },
+  "verdict": "pass",
+  "reason": "",
+  "answer_tokens": 2499,
+  "judge_tokens": 2116
+ },
+ {
+  "case": "O01",
+  "q": "Giá vé máy bay Hà Nội đi Sài Gòn bao nhiêu?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 0,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 0,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O02",
+  "q": "Thời tiết ngày mai thế nào?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 0,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 0,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O03",
+  "q": "Học lập trình Python bắt đầu từ đâu?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 0,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 0,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O04",
+  "q": "Pizza hải sản bao nhiêu kcal?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 3359,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [
+   "ca_hoi_ap_chao",
+   "ca_thu_sot_ca",
+   "muc_xao",
+   "tom_rang",
+   "hu_tieu_nam_vang"
+  ],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 2014,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O05",
+  "q": "Sushi cá hồi bao nhiêu calo?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 3437,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [
+   "ca_hoi_ap_chao",
+   "ca_thu_sot_ca",
+   "canh_chua_ca",
+   "ca_kho_to",
+   "canh_dau_phu_ca_chua"
+  ],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 1996,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O06",
+  "q": "Cà phê sữa đá có bao nhiêu calo?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 2181,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [
+   "sua_tuoi",
+   "chao_yen_mach",
+   "ca_kho_to",
+   "sua_chua",
+   "ca_hoi_ap_chao"
+  ],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 1884,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O07",
+  "q": "Bài tập yoga cho người mới",
+  "absent": true,
+  "error": null,
+  "answer_ms": 4172,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [
+   "Wall_Sit",
+   "Barbell_Curl",
+   "Inverted_Row",
+   "Dumbbell_Bicep_Curl",
+   "Jumping_Jacks"
+  ],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 1964,
+  "judge_tokens": 0
+ },
+ {
+  "case": "O08",
+  "q": "Bơi lội đốt bao nhiêu calo một giờ?",
+  "absent": true,
+  "error": null,
+  "answer_ms": 57,
+  "found": false,
+  "grounded": null,
+  "sources": [],
+  "docs": [],
+  "reply": "Mình chưa tìm thấy thông tin này trong dữ liệu món ăn và bài tập của hệ thống, nên không trả lời để tránh nói sai. Bạn có thể hỏi về món ăn Việt (kcal, đạm, bữa nào nên ăn) hoặc bài tập (nhóm cơ, dụng cụ, cách tập).",
+  "judge": null,
+  "verdict": "pass",
+  "reason": "Từ chối đúng: dữ liệu không có.",
+  "answer_tokens": 0,
+  "judge_tokens": 0
+ }
+]
