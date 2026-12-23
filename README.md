@@ -1,6 +1,6 @@
 # FitMeal VN – LLM-powered Fitness & Meal Plan Pipeline
 
-Ứng dụng web lập **thực đơn 7 ngày** (món Việt) và **lịch tập tuần** từ mô tả tự nhiên. Toàn bộ thao tác diễn ra trong **một màn hình trợ lý hỏi – đáp (RAG)**: hệ thống chỉ chạy khi người dùng hỏi. Câu hỏi kiến thức được trả lời từ dữ liệu món ăn / bài tập (truy xuất lai BM25 + vector e5, ChromaDB) kèm nguồn; kế hoạch tuần chỉ được lập khi người dùng yêu cầu. Kiến trúc: [docs/kien-truc-rag.md](docs/kien-truc-rag.md).
+Ứng dụng web lập **thực đơn 7 ngày** (món Việt) và **lịch tập tuần** từ mô tả tự nhiên. Toàn bộ thao tác diễn ra trong **một màn hình trợ lý hỏi – đáp (RAG)**: hệ thống chỉ chạy khi người dùng hỏi. Câu hỏi kiến thức được trả lời từ dữ liệu món ăn / bài tập (truy xuất lai BM25 + vector e5, ChromaDB) kèm nguồn; kế hoạch tuần chỉ được lập khi người dùng yêu cầu.
 
 **Hồ sơ bắt buộc trước khi hỏi đáp** (`POST /api/profiles/form`): lần đầu mở ứng dụng, người dùng điền form 3 bước (thông tin cơ bản → mục tiêu & tập luyện → ăn uống & sức khỏe). Không gọi LLM: guardrail sàng lọc, công thức tính mục tiêu kcal/đạm, rồi `app/core/roadmap.py` tính **lộ trình**: BMI, cân nặng mục tiêu (người dùng đặt hoặc hệ thống gợi ý trong vùng an toàn), tốc độ kg/tuần, số tuần, ngày dự kiến, 3 giai đoạn và cân nặng dự kiến mỗi 4 tuần. Chỉ khi hồ sơ hợp lệ, khung trợ lý mới mở.
 
@@ -15,7 +15,6 @@ Nguyên tắc: **LLM chọn, code tính** – LLM chỉ chọn mã món/bài t�
 | UC02 | Lập kế hoạch tuần | thực đơn: chọn món + khẩu phần, sửa theo validator (≤ 3 vòng); lịch tập: chọn bài theo nhóm cơ, dụng cụ, trình độ |
 | UC03 | Trò chuyện điều chỉnh kế hoạch | agent gọi 6 công cụ (đổi món, thay bài tập, đổi hồ sơ…), câu trả lời được kiểm grounding |
 
-Tài liệu phân tích thiết kế: [docs/phan-tich-thiet-ke.md](docs/phan-tich-thiet-ke.md).
 
 ## Yêu cầu
 
